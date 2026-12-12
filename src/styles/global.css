@@ -32,6 +32,12 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
+/*
+ * Nada pode passar da borda direita da tela. "overflow-x: hidden" no <body> não basta no celular:
+ * o Safari do iPhone (e outros) o ignora ao tirar o zoom e mostra uma faixa branca à direita.
+ * Por isso o corte é feito em cada bloco da página. "clip" corta sem criar barra de rolagem.
+ */
+#topo, #conteudo, body > footer, body > main, .ch-wrap { overflow-x: hidden; overflow-x: clip; }
 img, video, svg { max-width: 100%; }
 img { height: auto; }
 a { color: var(--green); }
@@ -188,6 +194,11 @@ main { display: flex; flex-direction: column; }
   .sticky .mbtn { width: 40px; height: 40px; }
 }
 @media (min-width: 821px) { .mmenu { display: none; } }
+/* Navegadores sem popover (iOS anterior ao 17): sem menu suspenso, com o seletor de idioma na barra. */
+@supports not selector(:popover-open) {
+  .mmenu, .mbtn { display: none !important; }
+  .hero__end .langs { display: flex !important; }
+}
 @media (max-width: 360px) { .sticky .navcta { display: none; } }
 @media (prefers-reduced-motion: reduce) { .mmenu, .mbtn__bars span { transition: none; } }
 @media (prefers-reduced-motion: reduce) { .sticky, .slogo .sw, .slogo img { transition: none; } }

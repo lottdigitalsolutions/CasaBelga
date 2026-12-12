@@ -94,8 +94,12 @@ const TXT = {
 const site = Astro.site!;
 const houseUrl = new URL(ROUTES.house[lang], site).href;
 const jsonLd = choiceJsonLd({ lang, site, canonical: new URL(ROUTES.choice[lang], site).href, description: TXT.description, houseUrl });
-const imgOpts = { widths: [480, 720, 960, 1280, 1600, 1920], sizes: '(max-width: 820px) 100vw, 50vw', format: 'webp' as const, quality: 80 };
-const pre = await getImage({ src: casa, ...imgOpts });
+// As fotos preenchem a altura do painel e são cortadas dos lados (object-fit: cover), então a
+// largura exibida depende da ALTURA da tela: largura ≈ altura × proporção da foto (+ zoom do hover).
+// Ex.: notebook 1440×900 → a Villa Bosque (16:9) aparece com ~1600px, não com metade da tela (720px).
+const villaOpts = { widths: [640, 960, 1280, 1600, 1800], sizes: '(max-width: 820px) 140vh, 190vh', format: 'webp' as const, quality: 88 };
+const casaOpts = { widths: [640, 960, 1200], sizes: '(max-width: 820px) 105vh, 145vh', format: 'webp' as const, quality: 86 };
+const pre = await getImage({ src: casa, ...casaOpts });
 const villaUrl = SITE.villaBosqueUrl;
 
 ---
@@ -105,7 +109,7 @@ const villaUrl = SITE.villaBosqueUrl;
   description={TXT.description}
   alternates={ROUTES.choice}
   jsonLd={jsonLd}
-  preloadImage={{ srcset: pre.srcSet.attribute, sizes: imgOpts.sizes }}
+  preloadImage={{ srcset: pre.srcSet.attribute, sizes: casaOpts.sizes }}
   ogAlt={TXT.s.alt}
 >
   <main class="ch-wrap">
@@ -117,7 +121,7 @@ const villaUrl = SITE.villaBosqueUrl;
 
     <!-- LITORAL NORTE · VILLA BOSQUE -->
     <section class="ch-half ch-n" aria-labelledby="ch-n-t">
-      <Image src={villa} alt={TXT.n.alt} class="ch-photo" style="object-position:42% 60%" {...imgOpts} loading="eager" />
+      <Image src={villa} alt={TXT.n.alt} class="ch-photo" style="object-position:42% 60%" {...villaOpts} loading="eager" fetchpriority="high" />
       <div class="ch-shade"></div>
       <div class="ch-veil"></div>
       <div class="ch-body">
@@ -145,7 +149,7 @@ const villaUrl = SITE.villaBosqueUrl;
 
     <!-- LITORAL SUL · CASABELGA -->
     <section class="ch-half ch-s" aria-labelledby="ch-s-t">
-      <Image src={casa} alt={TXT.s.alt} class="ch-photo" style="object-position:50% 55%" {...imgOpts} loading="eager" fetchpriority="high" />
+      <Image src={casa} alt={TXT.s.alt} class="ch-photo" style="object-position:50% 55%" {...casaOpts} loading="eager" fetchpriority="high" />
       <div class="ch-shade"></div>
       <div class="ch-veil"></div>
       <div class="ch-body">
