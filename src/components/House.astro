@@ -1,0 +1,96 @@
+---
+import Icon from './Icon.astro';
+import canario from '../assets/canario-palha-v3.webp';
+import { guideTopics } from '../data/content';
+import { useT, translateBlock, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const t = useT(Astro.props.lang);
+
+const stats = [
+  { n: '5', icon: 'bed', label: 'quartos, 3 suítes' },
+  { n: '15', icon: 'bed', label: 'camas', extra: '10 de solteiro · 5 de casal' },
+  { n: '15', icon: 'users', label: 'hóspedes' },
+  { n: '15 min', icon: 'beach', label: 'a pé da praia' },
+] as const;
+const amenities = [
+  ['pool', 'Piscina com bar molhado'],
+  ['jacuzzi', 'Jacuzzi'],
+  ['gourmet', 'Área gourmet'],
+  ['beach', 'Deck com redes'],
+  ['snow', 'Ar-condicionado'],
+  ['wifi', 'Wi-fi'],
+  ['car', 'Garagem'],
+  ['paw', 'Pet friendly'],
+] as const;
+---
+<section id="casa" class="section bg-cream" aria-labelledby="casa-t">
+  <div class="wrap house">
+    <div class="house__intro">
+      <div class="house__head">
+        <span class="eyebrow" data-reveal>{t('A casa')}</span>
+        <h2 id="casa-t" class="h2" data-reveal>{t('Espaço para tod')}<span data-perch-word>{t('#perch-todo') || 'o'}</span> {t('mundo, com tudo que há de melhor')}</h2>
+        <p class="text" data-reveal>{t('Uma casa de veraneio contemporânea, pensada para grupos grandes sem perder o aconchego. Veja o que ela oferece.')}</p>
+      </div>
+      <div class="stats">
+        {stats.map((s) => (
+          <div class="stat" data-reveal>
+            <b>{s.n}</b>
+            <span class="stat__lbl"><Icon name={s.icon} size={18} />{t(s.label)}</span>
+            {'extra' in s && <span class="stat__extra">{t(s.extra)}</span>}
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <ul class="amen" aria-label={t('O que a casa oferece')}>
+      {amenities.map(([icon, label]) => (
+        <li data-reveal><Icon name={icon} size={32} /><span>{t(label)}</span></li>
+      ))}
+    </ul>
+
+    <div class="center">
+      <button type="button" class="guide-btn" data-guide-open aria-haspopup="dialog">
+        <Icon name="guide" size={22} stroke="#9A5B22" strokeWidth={1.7} />
+        {t('Guia do hóspede')}
+      </button>
+    </div>
+  </div>
+</section>
+
+<dialog id="cb-guide" class="guide-dlg" aria-labelledby="cb-guide-t">
+  <div class="guide">
+    <div class="guide__head">
+      <div>
+        <span class="guide__brand">CasaBelga</span>
+        <h2 id="cb-guide-t" class="guide__title">{t('Guia do hóspede').replace(/\s\S+$/, '')} <span>{t('Guia do hóspede').match(/\S+$/)?.[0]}</span></h2>
+      </div>
+      <button type="button" class="guide__x" data-guide-close aria-label={t('Fechar guia')}><Icon name="close" size={18} strokeWidth={1.8} /></button>
+    </div>
+    <div class="guide__body">
+      <div class="guide__nav" role="tablist" aria-label={t('Tópicos do guia')} aria-orientation="vertical">
+        {guideTopics.map((g, i) => (
+          <button type="button" role="tab" id={`gt-${i}`} aria-controls={`gp-${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{t(g.title)}</button>
+        ))}
+      </div>
+      <div class="guide__panels" data-native-scroll>
+        {guideTopics.map((g, i) => (
+          <div role="tabpanel" id={`gp-${i}`} aria-labelledby={`gt-${i}`} hidden={i !== 0} tabindex="0">
+            {g.intro && <p class="guide__intro">{t(g.intro)}</p>}
+            {g.items.map((it) => (
+              <div class="guide__item">
+                <h3>{t(it.h)}</h3>
+                <p>{translateBlock(Astro.props.lang, it.t)}</p>
+              </div>
+            ))}
+            {g.outro && (
+              <div class="guide__outro">
+                <img src={canario.src} width="44" height="34" alt="" loading="lazy" />
+                <p>{t(g.outro)}</p>
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</dialog>

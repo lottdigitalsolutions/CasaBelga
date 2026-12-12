@@ -1,0 +1,22 @@
+---
+import { faq } from '../data/content';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const t = useT(Astro.props.lang);
+---
+<section id="faq" class="section bg-cream" aria-labelledby="faq-t">
+  <div class="faq">
+    <div class="sec-head-col">
+      <span class="eyebrow" data-reveal>{t('Dúvidas')}</span>
+      <h2 id="faq-t" class="h2" data-reveal>{t('Perguntas frequentes')}</h2>
+    </div>
+    <div class="faq__list">
+      {faq.map(([q, a], i) => (
+        <details name="faq" open={i === 0} data-reveal>
+          <summary>{t(q)}<span class="faq__sign" aria-hidden="true"></span></summary>
+          <p>{t(a)}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

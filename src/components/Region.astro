@@ -1,0 +1,30 @@
+---
+import { Image } from 'astro:assets';
+import { places } from '../data/content';
+import { asset } from '../lib/images';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const t = useT(Astro.props.lang);
+---
+<section id="regiao" class="section bg-cream" aria-labelledby="regiao-t">
+  <div class="wrap region">
+    <div class="sec-head-col">
+      <span class="eyebrow" data-reveal>{t('Região')}</span>
+      <h2 id="regiao-t" class="h2" data-reveal>{t('Praias e passeios por perto')}</h2>
+    </div>
+    <div class="places">
+      {places.map((p) => (
+        <article class="place" data-reveal>
+          <div class="place__img">
+            <Image src={asset(p.img)} alt={t(p.name)} widths={[400, 600, 900]} sizes="(max-width: 600px) 92vw, (max-width: 1100px) 45vw, 290px" quality={86} loading="lazy" />
+            <span class="badge">{t(p.dist)}</span>
+          </div>
+          <div class="place__body">
+            <h3>{t(p.name)}</h3>
+            <p>{t(p.text)}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

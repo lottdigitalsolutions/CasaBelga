@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import canario from '../assets/canario-palha-v3.webp';
+---
+<Base lang="pt" title="Página não encontrada · CasaBelga" description="A página que você procura não existe." noindex>
+  <main class="nf">
+    <img src={canario.src} width="72" height="55" alt="" />
+    <h1>Essa página voou para longe.</h1>
+    <p>Page not found · Página no encontrada</p>
+    <div class="btn-row" style="justify-content:center">
+      <a class="btn btn--gold" href="/">Voltar ao início</a>
+      <a class="btn btn--ghost-light" href="/casabelga/">CasaBelga</a>
+      <a class="btn btn--ghost-light" href="/en/">English</a>
+      <a class="btn btn--ghost-light" href="/es/">Español</a>
+    </div>
+  </main>
+</Base>

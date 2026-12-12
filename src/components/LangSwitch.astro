@@ -1,0 +1,18 @@
+---
+import { LANGS, LOCALE_META, ROUTES, type Lang, type Page } from '../i18n';
+interface Props { lang: Lang; page?: Page; hidden?: boolean }
+const { lang, page = 'house', hidden = false } = Astro.props;
+const names: Record<Lang, string> = { pt: 'Português', en: 'English', es: 'Español' };
+---
+<nav class="langs" aria-label="Idioma / Language">
+  {LANGS.map((l) => (
+    <a
+      href={ROUTES[page][l]}
+      hreflang={LOCALE_META[l].htmlLang}
+      lang={LOCALE_META[l].htmlLang}
+      aria-current={l === lang ? 'page' : undefined}
+      aria-label={names[l]}
+      tabindex={hidden ? -1 : undefined}
+    >{LOCALE_META[l].code}</a>
+  ))}
+</nav>

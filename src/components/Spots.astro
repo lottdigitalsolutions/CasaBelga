@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { spots } from '../data/content';
+import { asset } from '../lib/images';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const t = useT(Astro.props.lang);
+const filters = [
+  ['bares', 'Bares'],
+  ['clubes', 'Clubes'],
+  ['restaurantes', 'Restaurantes'],
+] as const;
+const catName = { bares: 'Bar', clubes: 'Clube', restaurantes: 'Restaurante' } as const;
+---
+<section id="sabores" class="section spots-sec" aria-labelledby="sabores-t">
+  <div class="wrap spots">
+    <div class="spots__head">
+      <div class="sec-head-col">
+        <span class="eyebrow" data-reveal>{t('Bares, clubes e restaurantes')}</span>
+        <h2 id="sabores-t" class="h2" data-reveal>{t('Onde comer, beber e curtir')}</h2>
+        <p class="text" data-reveal>{t('Nossas indicações na Barra de São Miguel para o almoço pé na areia, o drinque do fim de tarde e a noite fora.')}</p>
+      </div>
+      <div class="filters" role="group" aria-label={t('Filtrar por tipo')} data-reveal>
+        {filters.map(([k, label], i) => (
+          <button type="button" class="chip" data-filter={k} aria-pressed={i === 0 ? 'true' : 'false'}>{t(label)}</button>
+        ))}
+      </div>
+    </div>
+    <div class="spot-grid" id="cb-spots">
+      {spots.map((sp) => (
+        <article class="spot" data-cats={sp.cats.join(' ')} hidden={!sp.cats.includes('bares')}>
+          <button type="button" class="spot__img" data-spot={sp.name} aria-label={`${t('Ampliar foto')}: ${sp.name}`}>
+            <Image src={asset(sp.img)} alt={sp.name} widths={[400, 680, 1000]} sizes="(max-width: 700px) 92vw, 380px" quality={84} loading="lazy" style={`object-position:${sp.pos}`} />
+            <span class="spot__tag">{sp.cats.map((c) => t(catName[c])).join(' · ')}</span>
+            {sp.delivery && <span class="spot__deliv"><Icon name="truck" size={14} strokeWidth={2} />{t('Delivery')}</span>}
+          </button>
+          <div class="spot__body">
+            <h3 title={sp.name}>{sp.name}</h3>
+            {sp.desc && <p class="spot__desc">{t(sp.desc)}</p>}
+            {sp.addr && <address class="spot__addr"><Icon name="pin" size={16} stroke="#9A5B22" strokeWidth={2} />{sp.addr}</address>}
+            {(sp.tel || sp.ig) && (
+              <div class="spot__links">
+                {sp.tel && <a href={`tel:+55${sp.tel.replace(/\D/g, '')}`}>{sp.tel}</a>}
+                {sp.ig && <a class="ig" href={`https://www.instagram.com/${sp.ig.slice(1)}/`} target="_blank" rel="noopener noreferrer">{sp.ig}</a>}
+              </div>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

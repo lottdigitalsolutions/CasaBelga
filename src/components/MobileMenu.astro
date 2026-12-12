@@ -1,0 +1,33 @@
+---
+/**
+ * Menu suspenso para celular e tablet (até 820px), aberto pelo botão no canto superior direito.
+ * Usa o popover nativo do navegador: fecha com Esc, com toque fora e ao escolher um link.
+ */
+import Icon from './Icon.astro';
+import LangSwitch from './LangSwitch.astro';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang; wa: string }
+const { lang, wa } = Astro.props;
+const t = useT(lang);
+const links: [string, string][] = [
+  ['#galeria', 'Galeria'],
+  ['#casa', 'A casa'],
+  ['#condominio', 'Condomínio'],
+  ['#datas', 'Datas livres'],
+  ['#depoimentos', 'Avaliações'],
+  ['#regiao', 'Região'],
+  ['#localizacao', 'Localização'],
+  ['#faq', 'Dúvidas'],
+];
+---
+<div id="cb-menu" class="mmenu" popover aria-label={t('Menu')}>
+  <nav aria-label={t('Menu')}>
+    <ul class="mmenu__links">
+      {links.map(([href, label]) => <li><a href={href}>{t(label)}<Icon name="arrowRight" size={14} /></a></li>)}
+    </ul>
+  </nav>
+  <div class="mmenu__foot">
+    <LangSwitch lang={lang} />
+    <a href={wa} target="_blank" rel="noopener noreferrer" class="mmenu__wa"><Icon name="whatsapp" size={18} />{t('Falar no WhatsApp')}</a>
+  </div>
+</div>

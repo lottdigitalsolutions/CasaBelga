@@ -1,0 +1,45 @@
+---
+import Icon from './Icon.astro';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang; waGeneric: string }
+const { lang, waGeneric } = Astro.props;
+const t = useT(lang);
+---
+<section id="datas" class="section bg-cream" aria-labelledby="datas-t">
+  <div class="wrap cal-sec">
+    <div class="sec-head-c">
+      <span class="eyebrow" data-reveal>{t('Agenda')}</span>
+      <h2 id="datas-t" class="h2" data-reveal>{t('Veja as datas livres')}</h2>
+      <p class="text" data-reveal>{t('Calendário atualizado com as reservas do Airbnb. Escolha a entrada e a saída e envie pelo WhatsApp.')}</p>
+    </div>
+
+    <div class="cal" id="cb-cal" data-reveal>
+      <div class="cal__months" aria-live="polite">
+        <noscript>
+          <p class="cal__status">{t('Para ver o calendário, ative o JavaScript ou fale com a gente pelo WhatsApp.')}</p>
+        </noscript>
+      </div>
+      <p class="cal__status" id="cb-cal-status" role="status"></p>
+
+      <div class="cal__foot">
+        <div class="cal__sel">
+          <div class="cal__field"><span>{t('Entrada')}</span><b id="cb-in">—</b></div>
+          <div class="cal__field"><span>{t('Saída')}</span><b id="cb-out">—</b></div>
+          <div class="cal__field"><span>{t('Noites')}</span><b id="cb-nights">—</b></div>
+          <button type="button" class="minlink cal__clear" id="cb-clear" hidden>
+            <Icon name="close" size={13} strokeWidth={2} />{t('Limpar datas')}
+          </button>
+        </div>
+        <div class="cal__end">
+          <div class="legend">
+            <span><i style="background:#EBE2D2"></i>{t('Ocupado')}</span>
+            <span><i style="background:#A9C29A"></i>{t('Sua estadia')}</span>
+          </div>
+          <a id="cb-wa" href={waGeneric} target="_blank" rel="noopener noreferrer" class="btn btn--green cal__wa">
+            <span class="bullet"></span><span id="cb-wa-label">{t('Escolha a data de entrada')}</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

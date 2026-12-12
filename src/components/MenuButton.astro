@@ -1,0 +1,9 @@
+---
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang; hidden?: boolean }
+const { lang, hidden = false } = Astro.props;
+const t = useT(lang);
+---
+<button type="button" class="mbtn" popovertarget="cb-menu" aria-label={t('Abrir menu')} tabindex={hidden ? -1 : undefined}>
+  <span class="mbtn__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+</button>

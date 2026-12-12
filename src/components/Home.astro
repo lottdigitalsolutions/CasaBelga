@@ -1,0 +1,133 @@
+---
+import Base from '../layouts/Base.astro';
+import StickyBar from './StickyBar.astro';
+import MobileMenu from './MobileMenu.astro';
+import Bird from './Bird.astro';
+import Hero from './Hero.astro';
+import Spirit from './Spirit.astro';
+import Gallery from './Gallery.astro';
+import House from './House.astro';
+import Condo from './Condo.astro';
+import Feature from './Feature.astro';
+import Calendar from './Calendar.astro';
+import Reviews from './Reviews.astro';
+import Region from './Region.astro';
+import Spots from './Spots.astro';
+import Location from './Location.astro';
+import Faq from './Faq.astro';
+import Instagram from './Instagram.astro';
+import Cta from './Cta.astro';
+import Footer from './Footer.astro';
+import Lightbox from './Lightbox.astro';
+import { photos, galleryCategories, condoPhotos, spots } from '../data/content';
+import { waLink } from '../data/site';
+import { lightboxPhoto, asset } from '../lib/images';
+import { houseJsonLd } from '../lib/jsonld';
+import { getImage } from 'astro:assets';
+import ogImage from '../assets/og-casabelga.jpg';
+import { useT, LOCALE_META, ROUTES, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useT(lang);
+
+const title = t('CasaBelga · Casa de temporada na Barra de São Miguel, Alagoas');
+const description = t(
+  'Casa de praia para até 15 hóspedes na Barra de São Miguel (AL): 5 quartos, piscina com bar molhado, jacuzzi e área gourmet em condomínio fechado. Veja as datas livres e reserve pelo WhatsApp.',
+);
+// Foto do topo pré-carregada (mesma configuração do <Image> do Hero).
+const hero = await getImage({ src: asset('hero-casa'), widths: [640, 960, 1280, 1600, 1920], format: 'webp', quality: 80 });
+const site = Astro.site!;
+const jsonLd = houseJsonLd({ lang, site, canonical: new URL(ROUTES.house[lang], site).href, ogUrl: new URL(ogImage.src, site).href, description });
+const waGeneric = waLink(t('Olá! Gostaria de saber mais sobre a CasaBelga.'));
+
+// ---------- Dados do visualizador de fotos (gerados no build, já otimizados) ----------
+const byFile = (f: string) => photos.find((p) => p.src === `galeria/${f}`)!;
+const all = await Promise.all(photos.map((p) => lightboxPhoto(p.src, t(p.label), t(p.sub))));
+const cats = await Promise.all(
+  galleryCategories.map(async (c) => ({
+    name: t(c.name),
+    photos: c.files ? await Promise.all(c.files.map((f) => lightboxPhoto(byFile(f).src, t(byFile(f).title), t(byFile(f).sub)))) : undefined,
+    rooms: c.rooms
+      ? await Promise.all(
+          c.rooms.map(async (r) => ({
+            name: t(r.name),
+            info: r.info.map(t),
+            photos: await Promise.all(r.files.map((f) => lightboxPhoto(byFile(f).src, t(byFile(f).title)))),
+          })),
+        )
+      : undefined,
+  })),
+);
+const condo = await Promise.all(condoPhotos.map((p) => lightboxPhoto(p.src, t(p.label))));
+const spotPhotos = Object.fromEntries(
+  await Promise.all(spots.map(async (s) => [s.name, await lightboxPhoto(s.img, s.name)] as const)),
+);
+
+const MONTHS = Array.from({ length: 12 }, (_, m) =>
+  new Intl.DateTimeFormat(LOCALE_META[lang].intl, { month: 'long', timeZone: 'UTC' }).format(Date.UTC(2026, m, 15)),
+).map((s) => s.charAt(0).toUpperCase() + s.slice(1));
+const SHORT = {
+  pt: ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'],
+  en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+  es: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
+}[lang];
+
+const data = {
+  lang,
+  photos: { all, cats, condo, spots: spotPhotos },
+  cal: {
+    months: MONTHS,
+    short: SHORT,
+    week: { pt: ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'], en: ['S', 'M', 'T', 'W', 'T', 'F', 'S'], es: ['D', 'L', 'M', 'M', 'J', 'V', 'S'] }[lang],
+    peak: t('Alta temporada'),
+    prev: t('Meses anteriores'),
+    next: t('Próximos meses'),
+    booked: t('ocupado'),
+    of: t('de'),
+    wa: [t('Enviar datas no WhatsApp'), t('Escolha a data de saída'), t('Escolha a data de entrada')],
+    msgDates: t('Olá! Gostaria de reservar a CasaBelga de {a} a {b} ({n} noites).'),
+    msgGeneric: t('Olá! Gostaria de saber a disponibilidade da CasaBelga.'),
+    error: t('Não foi possível atualizar o calendário agora. Confirme as datas pelo WhatsApp.'),
+    loading: t('Carregando datas…'),
+  },
+};
+---
+<Base
+  lang={lang}
+  title={title}
+  description={description}
+  alternates={ROUTES.house}
+  jsonLd={jsonLd}
+  preloadImage={{ srcset: hero.srcSet.attribute, sizes: '100vw' }}
+  ogAlt={t('A casa e a piscina')}
+>
+  <a class="skip-link" href="#conteudo">{t('Pular para o conteúdo')}</a>
+  <div class="page">
+    <StickyBar lang={lang} />
+    <MobileMenu lang={lang} wa={waGeneric} />
+    <Bird />
+    <Hero lang={lang} waGeneric={waGeneric} />
+    <main id="conteudo">
+      <Spirit lang={lang} />
+      <Gallery lang={lang} />
+      <House lang={lang} />
+      <Condo lang={lang} />
+      <Feature lang={lang} />
+      <Calendar lang={lang} waGeneric={waGeneric} />
+      <Reviews lang={lang} />
+      <Region lang={lang} />
+      <Spots lang={lang} />
+      <Location lang={lang} />
+      <Faq lang={lang} />
+      <Instagram lang={lang} />
+      <Cta lang={lang} waGeneric={waGeneric} />
+    </main>
+    <Footer lang={lang} waGeneric={waGeneric} />
+  </div>
+  <Lightbox lang={lang} />
+  <script id="cb-data" type="application/json" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <script>
+    import '../scripts/main';
+  </script>
+</Base>

@@ -1,0 +1,32 @@
+{
+  "name": "casabelga-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site oficial da CasaBelga — casa de temporada na Barra de São Miguel, Alagoas.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "build:fast": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "@astrojs/vercel": "^12.0.1",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource-variable/montserrat": "^5.3.1",
+    "@fontsource/courier-prime": "^5.3.1",
+    "@fontsource/im-fell-english": "^5.3.1",
+    "astro": "^7.5.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
+  }
+}

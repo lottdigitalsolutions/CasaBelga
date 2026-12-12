@@ -1,0 +1,31 @@
+---
+import canario from '../assets/canario-palha-v3.webp';
+import LangSwitch from './LangSwitch.astro';
+import MenuButton from './MenuButton.astro';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useT(lang);
+const links = [
+  ['#galeria', 'Galeria'],
+  ['#casa', 'A casa'],
+  ['#condominio', 'Condomínio'],
+  ['#regiao', 'Região'],
+];
+---
+<header id="cb-sticky" class="sticky" aria-hidden="true">
+  <div class="sticky__in">
+    <a href="#topo" tabindex="-1" class="sticky__home" aria-label={t('CasaBelga, voltar ao topo')}>
+      <span class="slogo"><span class="sw">CasaBelga</span><img src={canario.src} width="60" height="46" alt="" /></span>
+    </a>
+    <nav class="slinks" aria-label={t('Galeria')}>
+      {links.map(([href, label]) => <a tabindex="-1" href={href}>{t(label)}</a>)}
+      <span class="sind" aria-hidden="true"></span>
+    </nav>
+    <div class="sticky__end">
+      <LangSwitch lang={lang} hidden />
+      <a href="#datas" tabindex="-1" class="navcta">{t('Ver datas')}</a>
+      <MenuButton lang={lang} hidden />
+    </div>
+  </div>
+</header>

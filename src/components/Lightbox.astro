@@ -1,0 +1,26 @@
+---
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const t = useT(Astro.props.lang);
+---
+<dialog id="cb-lb" class="lb" aria-label={t('Foto ampliada')}>
+  <div class="lb__top">
+    <div class="lb__caption">
+      <span class="lb__pos" id="cb-lb-pos"></span>
+      <span class="lb__cat" id="cb-lb-cat" hidden></span>
+      <span id="cb-lb-label"></span>
+      <span class="lb__sub" id="cb-lb-sub" hidden></span>
+    </div>
+    <div class="lb__rooms" id="cb-lb-rooms" role="group" aria-label={t('Escolha o quarto')} hidden></div>
+    <ul class="lb__info" id="cb-lb-info" aria-label={t('O que o quarto tem')} hidden></ul>
+    <div class="lb__strip" id="cb-lb-strip"></div>
+  </div>
+  <div class="lb__stage" id="cb-lb-stage">
+    <img class="lb__img" id="cb-lb-img" alt="" title={t('Clique para dar zoom')} decoding="async" />
+  </div>
+  <div class="lb__ctrl">
+    <button type="button" data-lb-prev aria-label={t('Foto anterior')}>{t('Anterior')}</button>
+    <button type="button" class="lb__close" data-lb-close>{t('Fechar')}</button>
+    <button type="button" data-lb-next aria-label={t('Próxima foto')}>{t('Próxima')}</button>
+  </div>
+</dialog>

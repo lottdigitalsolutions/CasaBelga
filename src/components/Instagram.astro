@@ -1,0 +1,34 @@
+---
+import { Image, getImage } from 'astro:assets';
+import Icon from './Icon.astro';
+import poster from '../assets/insta-post-1.webp';
+import post2 from '../assets/insta-post-2.webp';
+import { SITE } from '../data/site';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const t = useT(Astro.props.lang);
+const posterImg = await getImage({ src: poster, width: 940, format: 'webp', quality: 80 });
+---
+<section id="instagram" class="bg-sand" aria-label="Instagram">
+  <div class="insta">
+    <a class="insta__card" href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer">
+      <div class="insta__top">
+        <h2>{t('Siga-nos')}<br />{t('no Instagram')}</h2>
+        <Icon name="instagram" size={28} stroke="#2E4A36" />
+      </div>
+      <div class="insta__bottom">
+        <span class="insta__handle">{SITE.instagramHandle}</span>
+        <span class="insta__txt">{t('Bastidores, dias de sol e as datas livres em primeira mão.')}</span>
+        <span class="insta__follow"><Icon name="instagram" size={18} />{t('Seguir no Instagram')}</span>
+      </div>
+    </a>
+    <a class="insta__post" href={SITE.instagramPosts.video} target="_blank" rel="noopener noreferrer" aria-label={t('Ver post no Instagram')}>
+      <video data-autoplay src="/media/insta-post-1.mp4" poster={posterImg.src} muted loop playsinline preload="none" aria-hidden="true" width="470" height="776"></video>
+      <span class="insta__badge" aria-hidden="true"><Icon name="instagram" size={17} stroke="#F5EFE4" strokeWidth={1.8} /></span>
+    </a>
+    <a class="insta__post" href={SITE.instagramPosts.photo} target="_blank" rel="noopener noreferrer" aria-label={t('Ver post no Instagram')}>
+      <Image src={post2} alt="" widths={[400, 634, 900]} sizes="(max-width: 700px) 100vw, 33vw" quality={86} loading="lazy" />
+      <span class="insta__badge" aria-hidden="true"><Icon name="instagram" size={17} stroke="#F5EFE4" strokeWidth={1.8} /></span>
+    </a>
+  </div>
+</section>

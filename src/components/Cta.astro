@@ -1,0 +1,19 @@
+---
+import canario from '../assets/canario-palha-v3.webp';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang; waGeneric: string }
+const { lang, waGeneric } = Astro.props;
+const t = useT(lang);
+const ext = { target: '_blank', rel: 'noopener noreferrer' };
+---
+<section class="cta" aria-labelledby="cta-t">
+  <div class="cta__in">
+    <img data-perch class="cta__bird" src={canario.src} width="64" height="49" alt="" loading="lazy" />
+    <h2 id="cta-t" data-reveal>{t('Sua casa de praia para reunir todo mundo')}</h2>
+    <p data-reveal>{t('Veja as datas livres e fale com a gente pelo WhatsApp.')}</p>
+    <div class="btn-row" style="justify-content:center;gap:12px" data-reveal>
+      <a href={waGeneric} {...ext} class="btn btn--gold">{t('Falar no WhatsApp')}</a>
+      <a href="#datas" class="btn btn--ghost-light">{t('Ver datas livres')}</a>
+    </div>
+  </div>
+</section>

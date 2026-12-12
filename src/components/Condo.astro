@@ -1,0 +1,51 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { condoPhotos } from '../data/content';
+import { asset } from '../lib/images';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const t = useT(Astro.props.lang);
+const mosaic = [
+  { ci: 1, tag: 'Pista de corrida', pos: '50% 40%', tall: true },
+  { ci: 0, tag: 'Quadra de tênis', pos: '50% 60%' },
+  { ci: 9, tag: 'Play Kids', pos: '50% 40%' },
+];
+const label = (i: number) => t(condoPhotos[i].label);
+---
+<section id="condominio" class="section bg-sand" aria-labelledby="condo-t">
+  <div class="wrap condo">
+    <div class="condo__top">
+      <div class="condo__copy">
+        <span class="eyebrow" data-reveal>{t('Além da casa')}</span>
+        <h2 id="condo-t" class="h2" data-reveal>{t('E quando sair do portão, o lazer continua')}</h2>
+        <p class="text" data-reveal>{t('Tudo o que você viu até aqui fica dentro do')} <b>{t('Condomínio Arquipélago do Sol Grand Canaria')}</b>{t(': fechado, com portaria 24h e ruas tranquilas, onde as crianças andam de bicicleta e os adultos descansam sem preocupação.')}</p>
+        <p class="text" data-reveal>{t('Quadras, academia ao ar livre e espaço para os pequenos completam a estadia de quem quer variar o programa sem pegar o carro.')}</p>
+        <div style="margin-top:8px">
+          <button type="button" class="minlink" data-condo-toggle aria-expanded="false" aria-controls="cb-condo-all" data-more={t('Ver todas as áreas')} data-less={t('Ver menos')}>
+            <span>{t('Ver todas as áreas')}</span><Icon name="chevDown" size={14} class="chev" />
+          </button>
+        </div>
+      </div>
+      <div class="condo__mosaic">
+        {mosaic.map((m) => (
+          <button type="button" class:list={['cz', { 'cz--tall': m.tall }]} data-ci={m.ci} aria-label={`${t('Ampliar foto')}: ${label(m.ci)}`}>
+            <Image src={asset(condoPhotos[m.ci].src)} alt={t(condoPhotos[m.ci].alt)} widths={[360, 600, 900]} sizes={m.tall ? '(max-width: 900px) 46vw, 290px' : '(max-width: 900px) 46vw, 290px'} quality={86} style={`object-position:${m.pos}`} />
+            <span class="cz__tag">{t(m.tag)}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <div id="cb-condo-all" class="condo__all" hidden>
+      {condoPhotos.map((p, i) => (
+        <figure>
+          <button type="button" class="cz" data-ci={i} aria-label={`${t('Ampliar foto')}: ${label(i)}`}>
+            <Image src={asset(p.src)} alt={t(p.alt)} widths={[240, 400, 600]} sizes="(max-width: 480px) 45vw, 200px" quality={84} loading="lazy" />
+          </button>
+          <figcaption><span>{String(i + 1).padStart(2, '0')}</span>{label(i)}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>

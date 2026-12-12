@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+import canario from '../assets/canario-palha-v3.webp';
+import hero from '../assets/hero-casa.webp';
+import LangSwitch from './LangSwitch.astro';
+import MenuButton from './MenuButton.astro';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang; waGeneric: string }
+const { lang, waGeneric } = Astro.props;
+const t = useT(lang);
+---
+<header id="topo" class="hero">
+  <Image
+    src={hero}
+    alt=""
+    class="hero__bg"
+    format="webp"
+    widths={[640, 960, 1280, 1600, 1920]}
+    sizes="100vw"
+    quality={80}
+    loading="eager"
+    fetchpriority="high"
+    decoding="async"
+  />
+  <div class="hero__shade"></div>
+
+  <div class="hero__nav">
+    <a href="#topo" class="hero__home" aria-label={t('CasaBelga, voltar ao topo')}><img src={canario.src} width="56" height="43" alt="" /></a>
+    <nav class="hero__links" aria-label={t('Galeria')}>
+      <a href="#galeria">{t('Galeria')}</a>
+      <a href="#casa">{t('A casa')}</a>
+      <a href="#condominio">{t('Condomínio')}</a>
+      <a href="#regiao">{t('Região')}</a>
+    </nav>
+    <div class="hero__end">
+      <LangSwitch lang={lang} />
+      <a href="#datas" class="navcta">{t('Ver datas')}</a>
+      <MenuButton lang={lang} />
+    </div>
+  </div>
+
+  <div class="hero__body">
+    <span class="hero__kicker">{t('Casa de temporada')}</span>
+    <h1 class="hero__title logo-word">CasaBelga<span class="sr-only"> · {t('Casa de temporada')} · Barra de São Miguel, Alagoas</span><img src={canario.src} width="86" height="66" alt="" /></h1>
+    <span class="hero__place">Barra de São Miguel · Alagoas</span>
+    <p class="hero__condo">{t('Condomínio Arquipélago do Sol Grand Canaria')}</p>
+    <div class="hero__ctas">
+      <a href={waGeneric} target="_blank" rel="noopener noreferrer" class="btn btn--gold">{t('Falar no WhatsApp')}</a>
+      <a href="#datas" class="btn btn--ghost-light">{t('Ver datas livres')}</a>
+    </div>
+  </div>
+  <div></div>
+</header>

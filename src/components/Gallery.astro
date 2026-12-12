@@ -1,0 +1,55 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { galleryCategories, photos } from '../data/content';
+import { asset } from '../lib/images';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const t = useT(Astro.props.lang);
+
+const cards = galleryCategories.map((c, ci) => {
+  const files = c.rooms ? c.rooms[0].files : c.files!;
+  const first = photos.find((p) => p.src === `galeria/${files[0]}`)!;
+  const n = files.length;
+  const sub = c.rooms
+    ? t(`${c.rooms.length} quartos, com camas de casal e de solteiro, ar-condicionado e TV.`)
+    : (n > 1 ? `${n} ${t('fotos')} · ` : '') + t(first.sub);
+  return { ci, title: t(c.name), sub, img: asset(first.src) };
+});
+---
+<section id="galeria" class="gallery bg-sand" aria-labelledby="galeria-t">
+  <div class="gallery__stack">
+    <div class="gallery__head">
+      <div class="sec-head-col">
+        <span class="eyebrow" data-reveal>{t('Galeria')}</span>
+        <h2 id="galeria-t" class="h2" data-reveal>{t('Passeie pela casa')}</h2>
+      </div>
+      <p class="text" style="max-width:500px;line-height:1.65" data-reveal>{t('Da piscina com bar molhado aos quartos, cada ambiente foi pensado para receber bem: conforto para o grupo inteiro e espaço para cada um ter o seu momento.')}</p>
+    </div>
+
+    <div class="gwrap" data-reveal="fade">
+      <div class="gloop">
+        {[0, 1].map((r) =>
+          cards.map((c) => (
+            <article class="gcard" data-gcat={c.ci} aria-hidden={r === 1 ? 'true' : undefined}>
+              <Image src={c.img} alt="" widths={[400, 640, 900, 1200]} sizes="(max-width: 900px) 260px, 29vw" quality={86} loading="lazy" draggable="false" />
+              <div class="gcard__info">
+                <h3 class="gcard__title">{c.title}</h3>
+                <span class="gcard__sub"><span class="dot"></span>{c.sub}</span>
+                <button type="button" class="gcard__btn" data-gcat={c.ci} tabindex={r === 1 ? -1 : undefined} aria-label={`${t('Ver fotos')}: ${c.title}`}>
+                  <Icon name="expand" size={14} />{t('Ver fotos')}
+                </button>
+              </div>
+            </article>
+          )),
+        )}
+      </div>
+    </div>
+
+    <div class="gallery__more">
+      <button type="button" class="minlink" data-lb-all>
+        <Icon name="grid" size={15} />{t('Ver todas as fotos')}<Icon name="arrowRight" size={14} class="arrow" />
+      </button>
+    </div>
+  </div>
+</section>

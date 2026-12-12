@@ -1,0 +1,65 @@
+---
+import Icon from './Icon.astro';
+import airbnb from '../assets/airbnb-areia.webp';
+import { reviews } from '../data/content';
+import { SITE } from '../data/site';
+import { useT, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useT(lang);
+const guest = t('Hóspede no Airbnb');
+---
+<section id="depoimentos" class="section bg-sand" aria-labelledby="dep-t">
+  <div class="wrap reviews">
+    <div class="sec-head-row">
+      <div class="sec-head-col">
+        <span class="eyebrow" data-reveal>{t('Quem já ficou')}</span>
+        <h2 id="dep-t" class="h2" data-reveal>{t('Histórias de quem passou por aqui')}</h2>
+      </div>
+      <div class="score" data-reveal>
+        <b>5,0</b>
+        <span class="score__meta"><span class="stars" role="img" aria-label={t('5 estrelas')}>★★★★★</span><span>{t('12 avaliações no Airbnb')}</span></span>
+      </div>
+    </div>
+    <div class="rv-grid" id="cb-rv-track">
+      {reviews.map((r, i) => {
+        // Avaliações reais: mantidas no idioma original em que foram escritas.
+        const quote = r.quote;
+        const long = quote.length > 260;
+        return (
+          <figure class="review" data-reveal>
+            <div class="review__top">
+              <span class="stars" role="img" aria-label={t('5 estrelas')}>★★★★★</span>
+              <span class="review__src"><img src={airbnb.src} width="12" height="13" alt="" />Airbnb</span>
+            </div>
+            <div class="review__body">
+              <blockquote id={`cb-rv-${i}`} class:list={{ clamp: long }} lang={lang === 'pt' ? undefined : 'pt-BR'}>“{quote}”</blockquote>
+              {long && (
+                <button type="button" class="review__more ulink" aria-expanded="false" aria-controls={`cb-rv-${i}`} data-more={t('Ver mais')} data-less={t('Ver menos')}>{t('Ver mais')}</button>
+              )}
+            </div>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">{r.name.charAt(0).toUpperCase()}</span>
+              <span class="review__who"><b>{r.name}</b><span>{guest}</span></span>
+            </figcaption>
+          </figure>
+        );
+      })}
+    </div>
+    <!-- Carrossel no celular: setas e pontos (no computador as avaliações ficam lado a lado). -->
+    <div class="rv-nav">
+      <button type="button" class="rv-arrow rv-arrow--prev" data-rv-step="-1" aria-controls="cb-rv-track" aria-label={t('Anterior')}><Icon name="arrowRight" size={16} /></button>
+      <div class="rv-dots">
+        {reviews.map((_, i) => (
+          <button type="button" class="rv-dot" data-rv-dot={i} aria-controls="cb-rv-track" aria-label={`${t('Avaliação')} ${i + 1} / ${reviews.length}`} aria-current={i === 0 ? 'true' : undefined}></button>
+        ))}
+      </div>
+      <button type="button" class="rv-arrow" data-rv-step="1" aria-controls="cb-rv-track" aria-label={t('Próxima')}><Icon name="arrowRight" size={16} /></button>
+    </div>
+    <div class="center">
+      <a class="minlink" href={SITE.airbnbUrl} target="_blank" rel="noopener noreferrer">
+        <img src={airbnb.src} width="14" height="15" alt="" class="airbnb-ico" />{t('Acessar Airbnb')}<Icon name="arrowUpRight" size={13} class="arrow" />
+      </a>
+    </div>
+  </div>
+</section>
