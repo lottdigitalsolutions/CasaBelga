@@ -35,7 +35,7 @@ export const SITE = {
    * Endereço do site da Villa Bosque (botão "Conhecer a Villa Bosque" na página inicial).
    * Enquanto estiver vazio, o botão aparece como "Em breve".
    */
-  villaBosqueUrl: '' as string,
+  villaBosqueUrl: 'https://villa-bosque-rpsf.vercel.app/villa-bosque/' as string,
 } as const;
 
 export const waLink = (message: string) =>
