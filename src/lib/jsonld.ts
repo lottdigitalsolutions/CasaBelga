@@ -36,7 +36,7 @@ export function houseJsonLd({ lang, site, canonical, ogUrl, description }: Ctx &
             numberOfRooms: SITE.bedrooms,
             occupancy: { '@type': 'QuantitativeValue', maxValue: SITE.maxGuests },
             amenityFeature: [
-              'Piscina com bar molhado', 'Jacuzzi', 'Área gourmet', 'Deck com redes', 'Ar-condicionado', 'Wi-fi', 'Garagem', 'Pet friendly',
+              'Piscina com bar molhado', 'Hidromassagem aquecida', 'Área gourmet', 'Deck com redes', 'Ar-condicionado', 'Wi-fi', 'Garagem', 'Pet friendly',
             ].map((name) => ({ '@type': 'LocationFeatureSpecification', name: t(name), value: true })),
             containedInPlace: { '@type': 'Place', name: SITE.condominium },
             sameAs: [SITE.instagramUrl, SITE.airbnbUrl],

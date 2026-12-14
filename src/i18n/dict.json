@@ -15,21 +15,21 @@
   "In-water seats and the open kitchen right beside.",
   "Asientos en el agua y la cocina integrada al lado."
  ],
- "Piscina iluminada e jacuzzi": [
-  "Lit pool and jacuzzi",
-  "Piscina iluminada y jacuzzi"
+ "Piscina iluminada e hidromassagem": [
+  "Lit pool and hot tub",
+  "Piscina iluminada y hidromasaje"
  ],
- "À noite, luzes no deck e na piscina, com a jacuzzi elevada.": [
-  "At night, lights on the deck and pool, with the raised jacuzzi.",
-  "De noche, luces en el deck y la piscina, con el jacuzzi elevado."
+ "À noite, luzes no deck e na piscina, com a hidromassagem elevada.": [
+  "At night, lights on the deck and pool, with the raised hot tub.",
+  "De noche, luces en el deck y la piscina, con el hidromasaje elevado."
  ],
- "Jacuzzi com luz azul": [
-  "Jacuzzi with blue light",
-  "Jacuzzi con luz azul"
+ "Hidromassagem com luz azul": [
+  "Hot tub with blue light",
+  "Hidromasaje con luz azul"
  ],
- "Jacuzzi iluminada, com TV na parede de pedra.": [
-  "Lit jacuzzi with a TV on the stone wall.",
-  "Jacuzzi iluminado, con TV en la pared de piedra."
+ "Hidromassagem iluminada, com TV na parede de pedra.": [
+  "Lit hot tub with a TV on the stone wall.",
+  "Hidromasaje iluminado, con TV en la pared de piedra."
  ],
  "Pergolado com redes e espreguiçadeiras": [
   "Pergola with hammocks and sun loungers",
@@ -51,9 +51,9 @@
   "Breakfast outdoors",
   "Desayuno al aire libre"
  ],
- "Mesa de madeira com bancos ao lado da jacuzzi.": [
-  "Wooden table with benches next to the jacuzzi.",
-  "Mesa de madera con bancos junto al jacuzzi."
+ "Mesa de madeira com bancos ao lado da hidromassagem.": [
+  "Wooden table with benches next to the hot tub.",
+  "Mesa de madera con bancos junto al hidromasaje."
  ],
  "Pergolado e piscina": [
   "Pergola and pool",
@@ -195,9 +195,9 @@
   "Kitchen seen from the pool",
   "La cocina vista desde la piscina"
  ],
- "Bancada de madeira com banquetas, TV e a jacuzzi logo à frente.": [
-  "Wooden counter with stools, TV and the jacuzzi right in front.",
-  "Barra de madera con taburetes, TV y el jacuzzi justo enfrente."
+ "Bancada de madeira com banquetas, TV e a hidromassagem logo à frente.": [
+  "Wooden counter with stools, TV and the hot tub right in front.",
+  "Barra de madera con taburetes, TV y el hidromasaje justo enfrente."
  ],
  "Ver fotos": [
   "See photos",
@@ -803,17 +803,17 @@
   "Wooden deck, hammocks on the porch and the pool right in front.",
   "Deck de madera, hamacas en la galería y la piscina justo enfrente."
  ],
- "Bancos dentro da água e a cascata da jacuzzi.": [
-  "Seats in the water and the jacuzzi waterfall.",
-  "Bancos dentro del agua y la cascada del jacuzzi."
+ "Bancos dentro da água e a cascata da hidromassagem.": [
+  "Seats in the water and the hot tub waterfall.",
+  "Bancos dentro del agua y la cascada del hidromasaje."
  ],
  "Piscina iluminada": [
   "Lit-up pool",
   "Piscina iluminada"
  ],
- "À noite, a piscina e a jacuzzi ganham luz própria.": [
-  "At night, the pool and jacuzzi glow.",
-  "De noche, la piscina y el jacuzzi se iluminan."
+ "À noite, a piscina e a hidromassagem ganham luz própria.": [
+  "At night, the pool and hot tub glow.",
+  "De noche, la piscina y el hidromasaje se iluminan."
  ],
  "Redes no pergolado": [
   "Hammocks under the pergola",
@@ -963,13 +963,13 @@
   "Some beach houses you just visit. Others are where you finally disconnect.",
   "Hay casas de playa que se visitan. Y hay casas de playa donde por fin te desconectas."
  ],
- "A CasaBelga foi pensada para os encontros: a mesa grande na área gourmet, as crianças no bar molhado, a rede na varanda no fim da tarde. O grupo inteiro fica junto, sem ninguém abrir mão do seu canto.": [
-  "CasaBelga was designed for getting together: the big table in the outdoor kitchen, the kids at the swim-up bar, the hammock on the porch in the late afternoon. The whole group stays together, and everyone still has a corner of their own.",
-  "CasaBelga fue pensada para los encuentros: la mesa grande en el área gourmet, los niños en el bar dentro de la piscina, la hamaca en la terraza al final de la tarde. Todo el grupo se queda junto, sin que nadie renuncie a su rincón."
+ "A CasaBelga foi pensada para os encontros: a mesa grande na área gourmet, as crianças no bar molhado, a rede na varanda no fim da tarde. O grupo inteiro fica junto, sem ninguém abrir mão do seu espaço.": [
+  "CasaBelga was designed for getting together: the big table in the outdoor kitchen, the kids at the swim-up bar, the hammock on the porch in the late afternoon. The whole group stays together, and everyone still has a space of their own.",
+  "CasaBelga fue pensada para los encuentros: la mesa grande en el área gourmet, los niños en el bar dentro de la piscina, la hamaca en la terraza al final de la tarde. Todo el grupo se queda junto, sin que nadie renuncie a su espacio."
  ],
- "A poucos passos do mar da Barra de São Miguel, dentro de um condomínio tranquilo, a rotina fica do lado de fora do portão. Sem trânsito, sem horário, sem notificação: só pé na areia, mergulho na piscina e aquela sensação boa de se sentir livre.": [
-  "A short walk from the sea in Barra de São Miguel, inside a quiet gated community, everyday life stays outside the gate. No traffic, no schedule, no notifications: just toes in the sand, a dip in the pool and that good feeling of being free.",
-  "A pocos pasos del mar de Barra de São Miguel, dentro de un condominio tranquilo, la rutina se queda del otro lado del portón. Sin tráfico, sin horarios, sin notificaciones: solo pies en la arena, un chapuzón en la piscina y esa buena sensación de sentirse libre."
+ "A poucos passos da praia da Barra de São Miguel e dentro de um condomínio tranquilo, a rotina fica do lado de fora do portão. Sem trânsito, sem horário, sem notificação: só pé na areia, mergulho na piscina e aquela sensação boa de se sentir livre.": [
+  "A short walk from the beach in Barra de São Miguel and inside a quiet gated community, everyday life stays outside the gate. No traffic, no schedule, no notifications: just toes in the sand, a dip in the pool and that good feeling of being free.",
+  "A pocos pasos de la playa de Barra de São Miguel y dentro de un condominio tranquilo, la rutina se queda del otro lado del portón. Sin tráfico, sin horarios, sin notificaciones: solo pies en la arena, un chapuzón en la piscina y esa buena sensación de sentirse libre."
  ],
  "“Casa cheia, coração tranquilo.”": [
   "“Full house, easy heart.”",
@@ -995,9 +995,9 @@
   "In-water stools and a waterfall, facing the deck.",
   "Bancos dentro del agua y cascada, frente al deck."
  ],
- "Jacuzzi iluminada": [
-  "Lit jacuzzi",
-  "Jacuzzi iluminado"
+ "Hidromassagem iluminada": [
+  "Lit hot tub",
+  "Hidromasaje iluminado"
  ],
  "Elevada, ao lado da piscina, perfeita para as noites.": [
   "Raised, next to the pool, perfect for the evenings.",
@@ -1103,13 +1103,17 @@
   "guests",
   "huéspedes"
  ],
- "a pé da praia": [
-  "walk to the beach",
-  "a pie de la playa"
+ "500m": [
+  "500m",
+  "500m"
  ],
- "Jacuzzi": [
-  "Jacuzzi",
-  "Jacuzzi"
+ "da praia": [
+  "from the beach",
+  "de la playa"
+ ],
+ "Hidromassagem aquecida": [
+  "Heated hot tub",
+  "Hidromasaje climatizado"
  ],
  "Ar-condicionado": [
   "Air conditioning",
@@ -1407,9 +1411,9 @@
   "How far is the beach?",
   "¿A qué distancia está la playa?"
  ],
- "São cerca de 15 minutos a pé até a praia da Barra de São Miguel. A Praia do Gunga fica a poucos minutos de carro ou barco.": [
-  "It is about a 15-minute walk to Barra de São Miguel beach. Gunga Beach is a few minutes away by car or boat.",
-  "Son unos 15 minutos a pie hasta la playa de Barra de São Miguel. La Playa del Gunga está a pocos minutos en auto o barco."
+ "A casa fica a 500m da praia da Barra de São Miguel. A Praia do Gunga fica a poucos minutos de carro ou barco.": [
+  "The house is 500m from Barra de São Miguel beach. Gunga Beach is a few minutes away by car or boat.",
+  "La casa está a 500m de la playa de Barra de São Miguel. La Playa del Gunga está a pocos minutos en auto o barco."
  ],
  "Seguir no Instagram": [
   "Follow on Instagram",
@@ -1467,9 +1471,9 @@
   "Guest in the lit pool at night, with the outdoor kitchen behind",
   "Huésped en la piscina iluminada de noche, con el área gourmet al fondo"
  ],
- "@Piscina com bar molhado e cascata da jacuzzi durante o dia": [
-  "Pool with swim-up bar and jacuzzi waterfall during the day",
-  "Piscina con bar acuático y cascada del jacuzzi durante el día"
+ "@Piscina com bar molhado e cascata da hidromassagem durante o dia": [
+  "Pool with swim-up bar and hot tub waterfall during the day",
+  "Piscina con bar acuático y cascada del hidromasaje durante el día"
  ],
  "@Meses anteriores": [
   "Previous months",

@@ -26,7 +26,7 @@ export const SITE = {
   geo: { lat: -9.8341791, lng: -35.8902548 },
   checkin: '15:00',
   checkout: '12:00',
-  maxGuests: 15,
+  maxGuests: 20,
   bedrooms: 5,
   suites: 3,
   beds: 15,

@@ -13,24 +13,24 @@ export interface Photo {
 /** Todas as fotos da casa ("Ver todas as fotos"). */
 export const photos: Photo[] = [
   { label: 'A casa e a piscina', title: 'A casa e a piscina', sub: 'Deck de madeira, redes na varanda e a piscina logo à frente.', src: 'galeria/fachada-piscina' },
-  { label: 'Piscina com bar molhado', title: 'Piscina com bar molhado', sub: 'Bancos dentro da água e a cascata da jacuzzi.', src: 'galeria/piscina-bar-molhado' },
-  { label: 'Piscina iluminada', title: 'Piscina iluminada', sub: 'À noite, a piscina e a jacuzzi ganham luz própria.', src: 'galeria/piscina-noite' },
+  { label: 'Piscina com bar molhado', title: 'Piscina com bar molhado', sub: 'Bancos dentro da água e a cascata da hidromassagem.', src: 'galeria/piscina-bar-molhado' },
+  { label: 'Piscina iluminada', title: 'Piscina iluminada', sub: 'À noite, a piscina e a hidromassagem ganham luz própria.', src: 'galeria/piscina-noite' },
   { label: 'Redes no pergolado', title: 'Redes no pergolado', sub: 'Sombra, grama e uma rede para cada um.', src: 'galeria/redes-pergolado' },
   { label: 'Deck e área gourmet', title: 'Deck e área gourmet', sub: 'Da rede para a piscina em poucos passos.', src: 'galeria/deck-area-gourmet' },
   { label: 'Sofás, rede e mesa de centro', title: 'Sofás, rede e mesa de centro', sub: 'Área coberta com sofás de fibra, almofadas e rede.', src: 'galeria/patio-1' },
   { label: 'Rede com vista para a piscina', title: 'Rede com vista para a piscina', sub: 'A rede na varanda e a piscina logo à frente.', src: 'galeria/patio-2' },
   { label: 'Pergolado com redes e espreguiçadeiras', title: 'Pergolado com redes e espreguiçadeiras', sub: 'Deck de madeira, redes no pergolado e espreguiçadeiras ao sol.', src: 'galeria/exterior-1' },
   { label: 'Redes sob o pergolado', title: 'Redes sob o pergolado', sub: 'Gramado, redes e vista para a varanda e a piscina.', src: 'galeria/exterior-2' },
-  { label: 'Café da manhã ao ar livre', title: 'Café da manhã ao ar livre', sub: 'Mesa de madeira com bancos ao lado da jacuzzi.', src: 'galeria/exterior-3' },
+  { label: 'Café da manhã ao ar livre', title: 'Café da manhã ao ar livre', sub: 'Mesa de madeira com bancos ao lado da hidromassagem.', src: 'galeria/exterior-3' },
   { label: 'Pergolado e piscina', title: 'Pergolado e piscina', sub: 'As redes do pergolado com a piscina logo ao lado.', src: 'galeria/exterior-4' },
   { label: 'Piscina e deck à noite', title: 'Piscina e deck à noite', sub: 'Deck de madeira iluminado, gramado e a área gourmet ao fundo.', src: 'galeria/piscina-3' },
   { label: 'Piscina e área gourmet', title: 'Piscina e área gourmet', sub: "Bancos dentro d'água e a cozinha integrada logo ao lado.", src: 'galeria/piscina-4' },
-  { label: 'Piscina iluminada e jacuzzi', title: 'Piscina iluminada e jacuzzi', sub: 'À noite, luzes no deck e na piscina, com a jacuzzi elevada.', src: 'galeria/piscina-5' },
-  { label: 'Jacuzzi com luz azul', title: 'Jacuzzi com luz azul', sub: 'Jacuzzi iluminada, com TV na parede de pedra.', src: 'galeria/piscina-6' },
+  { label: 'Piscina iluminada e hidromassagem', title: 'Piscina iluminada e hidromassagem', sub: 'À noite, luzes no deck e na piscina, com a hidromassagem elevada.', src: 'galeria/piscina-5' },
+  { label: 'Hidromassagem com luz azul', title: 'Hidromassagem com luz azul', sub: 'Hidromassagem iluminada, com TV na parede de pedra.', src: 'galeria/piscina-6' },
   { label: 'Deck com espreguiçadeiras', title: 'Deck com espreguiçadeiras', sub: 'Espreguiçadeiras na beira da piscina e coqueiros ao fundo.', src: 'galeria/deck-espreguicadeiras' },
   { label: 'Cozinha completa', title: 'Cozinha completa', sub: 'Fogão, forno, micro-ondas, pratos e talheres, taças de vinho e itens básicos de cozinha.', src: 'galeria/cozinha-completa' },
   { label: 'Cooktop e panelas', title: 'Cooktop e panelas', sub: 'Cooktop na bancada de pedra, panelas e a TV ao lado.', src: 'galeria/cozinha-cooktop' },
-  { label: 'Cozinha vista da piscina', title: 'Cozinha vista da piscina', sub: 'Bancada de madeira com banquetas, TV e a jacuzzi logo à frente.', src: 'galeria/cozinha-vista-piscina' },
+  { label: 'Cozinha vista da piscina', title: 'Cozinha vista da piscina', sub: 'Bancada de madeira com banquetas, TV e a hidromassagem logo à frente.', src: 'galeria/cozinha-vista-piscina' },
   { label: 'Mesa posta', title: 'Mesa posta', sub: 'Mesa de madeira para as refeições ao ar livre.', src: 'galeria/mesa-posta' },
   { label: 'Sala de estar', title: 'Sala de estar', sub: 'Sofás, TV e a escada para os quartos.', src: 'galeria/sala-estar' },
   { label: 'Quarto 1 · Cama queen, TV e frigobar', title: 'Cama queen, TV e frigobar', sub: '', src: 'galeria/quarto1-1' },
@@ -133,7 +133,7 @@ export const spots: Spot[] = [
 ];
 
 export const places = [
-  { name: 'Praia da Barra de São Miguel', dist: '15 min a pé', text: 'Mar calmo protegido por arrecifes, ótimo para crianças.', img: 'regiao-praia-barra' },
+  { name: 'Praia da Barra de São Miguel', dist: '500m', text: 'Mar calmo protegido por arrecifes, ótimo para crianças.', img: 'regiao-praia-barra' },
   { name: 'Praia do Gunga', dist: '15 min de carro', text: 'Coqueiral, falésias e passeio de buggy até o mirante.', img: 'regiao-praia-gunga' },
   { name: 'Passeio de barco', dist: 'saída na Barra', text: 'Lagoa do Roteiro e piscinas naturais na maré baixa.', img: 'regiao-passeio-barco' },
   { name: 'Maceió', dist: '45 min de carro', text: 'Orla de Pajuçara, restaurantes e o artesanato do Pontal.', img: 'regiao-maceio' },
@@ -238,7 +238,7 @@ export const faq: [string, string][] = [
   ['Tem ar-condicionado?', 'Todos os quartos têm ar-condicionado. As áreas sociais são ventiladas e têm ventiladores de teto.'],
   ['Posso fazer festas ou eventos?', 'Pode, sim! Aniversários, encontros de família e confraternizações são bem-vindos. Só pedimos atenção ao som: a partir das 22h vale o horário de silêncio do condomínio, então a música precisa baixar.'],
   ['A cozinha é equipada?', 'Sim: geladeira, freezer, fogão, forno, micro-ondas, airfryer, louças e utensílios para 15 pessoas.'],
-  ['Qual a distância até a praia?', 'São cerca de 15 minutos a pé até a praia da Barra de São Miguel. A Praia do Gunga fica a poucos minutos de carro ou barco.'],
+  ['Qual a distância até a praia?', 'A casa fica a 500m da praia da Barra de São Miguel. A Praia do Gunga fica a poucos minutos de carro ou barco.'],
 ];
 
 /** Avaliações reais do Airbnb (texto original em português). */

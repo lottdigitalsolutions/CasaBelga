@@ -4,9 +4,9 @@ const extra: Record<string, [string, string]> = {
     'CasaBelga · Vacation home in Barra de São Miguel, Alagoas, Brazil',
     'CasaBelga · Casa de temporada en Barra de São Miguel, Alagoas, Brasil',
   ],
-  'Casa de praia para até 15 hóspedes na Barra de São Miguel (AL): 5 quartos, piscina com bar molhado, jacuzzi e área gourmet em condomínio fechado. Veja as datas livres e reserve pelo WhatsApp.': [
-    'Beach house for up to 15 guests in Barra de São Miguel, Alagoas, Brazil: 5 bedrooms, pool with swim-up bar, jacuzzi and gourmet area in a gated community. Check available dates and book on WhatsApp.',
-    'Casa de playa para hasta 15 huéspedes en Barra de São Miguel, Alagoas, Brasil: 5 habitaciones, piscina con bar acuático, jacuzzi y área gourmet en condominio cerrado. Mira las fechas libres y reserva por WhatsApp.',
+  'Casa de praia para até 20 hóspedes na Barra de São Miguel (AL): 5 quartos, piscina com bar molhado, hidromassagem aquecida e área gourmet em condomínio fechado. Veja as datas livres e reserve pelo WhatsApp.': [
+    'Beach house for up to 20 guests in Barra de São Miguel, Alagoas, Brazil: 5 bedrooms, pool with swim-up bar, heated hot tub and gourmet area in a gated community. Check available dates and book on WhatsApp.',
+    'Casa de playa para hasta 20 huéspedes en Barra de São Miguel, Alagoas, Brasil: 5 habitaciones, piscina con bar acuático, hidromasaje climatizado y área gourmet en condominio cerrado. Mira las fechas libres y reserva por WhatsApp.',
   ],
   Menu: ['Menu', 'Menú'],
   'Abrir menu': ['Open menu', 'Abrir menú'],
