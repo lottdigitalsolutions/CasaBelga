@@ -25,19 +25,19 @@ const TXT = {
     description:
       'Duas casas de praia em Alagoas: a CasaBelga, na Barra de São Miguel (litoral sul), e a Villa Bosque, na Barra de Santo Antônio (litoral norte). Escolha a sua e veja as datas livres.',
     kicker: 'Casas de temporada em Alagoas',
-    lead: 'Dois litorais, duas experiências. Qual é a sua?',
+    lead: 'Dois litorais, duas experiências. Qual é a sua preferida?',
     or: 'ou',
     soon: 'Em breve',
     n: {
       region: 'Litoral Norte · Barra de Santo Antônio',
-      text: 'Uma chácara em condomínio fechado, a 400 m da praia.',
-      chips: ['Condomínio Bosque Rio Mar', 'Até 16 hóspedes', 'Piscina adulto e infantil', 'Pets bem-vindos'],
+      text: 'Encantadora casa de praia em condomínio fechado, próximo da praia e do Rio Santo Antônio.',
+      chips: ['Condomínio Bosque Rio Mar', 'De 16 a 20 hóspedes', 'Piscina adulto e infantil', 'Pets bem-vindos', 'Fogo de Chão', 'Criação de Animais'],
       cta: 'Conhecer a Villa Bosque',
       alt: 'Villa Bosque: piscina adulto e infantil, gramado, área gourmet e a casa com varanda',
     },
     s: {
       region: 'Litoral Sul · Barra de São Miguel',
-      text: 'Casa com piscina e bar molhado, a 500m da praia.',
+      text: 'Casa exclusiva com piscina, bar molhado e hidromassagem aquecida, a 15 minutos da praia.',
       chips: ['20 hóspedes', '5 quartos, 3 suítes', 'Piscina com bar molhado', '★ 5,0 no Airbnb'],
       cta: 'Conhecer a CasaBelga',
       alt: 'CasaBelga: fachada, deck de madeira e piscina',
@@ -48,19 +48,19 @@ const TXT = {
     description:
       'Two beach houses in Alagoas, Brazil: CasaBelga in Barra de São Miguel (south coast) and Villa Bosque in Barra de Santo Antônio (north coast). Pick yours and check available dates.',
     kicker: 'Vacation homes in Alagoas',
-    lead: 'Two coastlines, two experiences. Which one is yours?',
+    lead: 'Two coastlines, two experiences. Which one do you prefer?',
     or: 'or',
     soon: 'Coming soon',
     n: {
       region: 'North Coast · Barra de Santo Antônio',
-      text: 'A country house in a gated community, 400 m from the beach.',
-      chips: ['Bosque Rio Mar gated community', 'Up to 16 guests', 'Adult and kids pools', 'Pets welcome'],
+      text: 'A charming beach house in a gated community, close to the beach and the Santo Antônio River.',
+      chips: ['Bosque Rio Mar gated community', '16 to 20 guests', 'Adult and kids pools', 'Pets welcome', 'Wood-fired stove', 'Farm animals'],
       cta: 'Discover Villa Bosque',
       alt: 'Villa Bosque: adult and kids pools, lawn, gourmet area and the house with its porch',
     },
     s: {
       region: 'South Coast · Barra de São Miguel',
-      text: 'A house with a pool and swim-up bar, 500m from the beach.',
+      text: 'An exclusive house with a pool, swim-up bar and heated hot tub, 15 minutes from the beach.',
       chips: ['20 guests', '5 bedrooms, 3 suites', 'Pool with swim-up bar', '★ 5.0 on Airbnb'],
       cta: 'Discover CasaBelga',
       alt: 'CasaBelga: façade, wooden deck and pool',
@@ -71,19 +71,19 @@ const TXT = {
     description:
       'Dos casas de playa en Alagoas, Brasil: CasaBelga, en Barra de São Miguel (litoral sur), y Villa Bosque, en Barra de Santo Antônio (litoral norte). Elige la tuya y mira las fechas libres.',
     kicker: 'Casas de temporada en Alagoas',
-    lead: 'Dos litorales, dos experiencias. ¿Cuál es la tuya?',
+    lead: 'Dos litorales, dos experiencias. ¿Cuál es tu preferida?',
     or: 'o',
     soon: 'Próximamente',
     n: {
       region: 'Litoral Norte · Barra de Santo Antônio',
-      text: 'Una chacra en condominio cerrado, a 400 m de la playa.',
-      chips: ['Condominio Bosque Rio Mar', 'Hasta 16 huéspedes', 'Piscina para adultos y niños', 'Mascotas bienvenidas'],
+      text: 'Encantadora casa de playa en condominio cerrado, cerca de la playa y del río Santo Antônio.',
+      chips: ['Condominio Bosque Rio Mar', 'De 16 a 20 huéspedes', 'Piscina para adultos y niños', 'Mascotas bienvenidas', 'Fogón a leña', 'Cría de animales'],
       cta: 'Conocer Villa Bosque',
       alt: 'Villa Bosque: piscina para adultos y niños, césped, área gourmet y la casa con terraza',
     },
     s: {
       region: 'Litoral Sur · Barra de São Miguel',
-      text: 'Casa con piscina y bar acuático, a 500m de la playa.',
+      text: 'Casa exclusiva con piscina, bar acuático e hidromasaje climatizado, a 15 minutos de la playa.',
       chips: ['20 huéspedes', '5 habitaciones, 3 suites', 'Piscina con bar acuático', '★ 5,0 en Airbnb'],
       cta: 'Conocer CasaBelga',
       alt: 'CasaBelga: fachada, deck de madera y piscina',
@@ -119,6 +119,25 @@ const villaUrl = SITE.villaBosqueUrl;
     </header>
     <div class="ch-langs"><LangSwitch lang={lang} page="choice" /></div>
 
+    <!-- LITORAL SUL · CASABELGA -->
+    <section class="ch-half ch-s" aria-labelledby="ch-s-t">
+      <Image src={casa} alt={TXT.s.alt} class="ch-photo" style="object-position:50% 55%" {...casaOpts} loading="eager" fetchpriority="high" />
+      <div class="ch-shade"></div>
+      <div class="ch-veil"></div>
+      <div class="ch-body">
+        <span class="ch-in ch-s-region" style="animation-delay:.45s">{TXT.s.region}</span>
+        <h2 id="ch-s-t" class="ch-in ch-s-title logo-word" style="animation-delay:.55s">CasaBelga<img src={canario.src} width="60" height="46" alt="" /></h2>
+        <span class="ch-rule ch-in" style="animation-delay:.65s"></span>
+        <p class="ch-in ch-s-text" style="animation-delay:.7s">{TXT.s.text}</p>
+        <ul class="ch-detail">{TXT.s.chips.map((c) => <li class="ch-chip">{c}</li>)}</ul>
+        <a class="ch-cta ch-in" href={ROUTES.house[lang]} style="animation-delay:.8s">
+          {TXT.s.cta}
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </a>
+      </div>
+    </section>
+    <div class="ch-div" aria-hidden="true"><span class="ch-or">{TXT.or}</span></div>
+
     <!-- LITORAL NORTE · VILLA BOSQUE -->
     <section class="ch-half ch-n" aria-labelledby="ch-n-t">
       <Image src={villa} alt={TXT.n.alt} class="ch-photo" style="object-position:42% 60%" {...villaOpts} loading="eager" fetchpriority="high" />
@@ -145,24 +164,5 @@ const villaUrl = SITE.villaBosqueUrl;
       </div>
     </section>
 
-    <div class="ch-div" aria-hidden="true"><span class="ch-or">{TXT.or}</span></div>
-
-    <!-- LITORAL SUL · CASABELGA -->
-    <section class="ch-half ch-s" aria-labelledby="ch-s-t">
-      <Image src={casa} alt={TXT.s.alt} class="ch-photo" style="object-position:50% 55%" {...casaOpts} loading="eager" fetchpriority="high" />
-      <div class="ch-shade"></div>
-      <div class="ch-veil"></div>
-      <div class="ch-body">
-        <span class="ch-in ch-s-region" style="animation-delay:.45s">{TXT.s.region}</span>
-        <h2 id="ch-s-t" class="ch-in ch-s-title logo-word" style="animation-delay:.55s">CasaBelga<img src={canario.src} width="60" height="46" alt="" /></h2>
-        <span class="ch-rule ch-in" style="animation-delay:.65s"></span>
-        <p class="ch-in ch-s-text" style="animation-delay:.7s">{TXT.s.text}</p>
-        <ul class="ch-detail">{TXT.s.chips.map((c) => <li class="ch-chip">{c}</li>)}</ul>
-        <a class="ch-cta ch-in" href={ROUTES.house[lang]} style="animation-delay:.8s">
-          {TXT.s.cta}
-          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-        </a>
-      </div>
-    </section>
   </main>
 </Base>

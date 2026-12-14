@@ -32,8 +32,9 @@ const t = useT(lang);
         </div>
         <div class="cal__end">
           <div class="legend">
-            <span><i style="background:#EBE2D2"></i>{t('Ocupado')}</span>
-            <span><i style="background:#A9C29A"></i>{t('Sua estadia')}</span>
+            <span><i class="lg-free"></i>{t('Livre')}</span>
+            <span><i class="lg-booked"></i>{t('Ocupado')}</span>
+            <span><i class="lg-stay"></i>{t('Sua estadia')}</span>
           </div>
           <a id="cb-wa" href={waGeneric} target="_blank" rel="noopener noreferrer" class="btn btn--green cal__wa">
             <span class="bullet"></span><span id="cb-wa-label">{t('Escolha a data de entrada')}</span>

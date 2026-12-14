@@ -1606,5 +1606,13 @@
  "Taxa de limpeza, piscineiro e energia até 50kw/dia. Para estimular o consumo consciente da energia, só cobramos quando ultrapassa essa média estabelecida.": [
   "Cleaning fee, pool maintenance and electricity up to 50 kW/day. To encourage mindful energy use, we only charge when usage goes over this set average.",
   "Tarifa de limpieza, mantenimiento de la piscina y energía hasta 50 kW/día. Para fomentar el consumo consciente de energía, solo cobramos cuando se supera ese promedio establecido."
+ ],
+ "Mapa do Google com a localização do condomínio": [
+  "Google map showing the location of the gated community",
+  "Mapa de Google con la ubicación del condominio"
+ ],
+ "Livre": [
+  "Available",
+  "Libre"
  ]
 }
