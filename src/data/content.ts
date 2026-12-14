@@ -71,7 +71,10 @@ export interface GalleryCategory {
 
 /** Categorias do carrossel da galeria. */
 export const galleryCategories: GalleryCategory[] = [
-  { name: 'Sala de estar', files: ['sala-estar'] },
+  // Ordem do carrossel: as áreas externas abrem a galeria.
+  { name: 'Exterior', files: ['fachada-piscina', 'exterior-1', 'exterior-3', 'exterior-4'] },
+  { name: 'Piscina', files: ['piscina-bar-molhado', 'piscina-noite', 'deck-area-gourmet', 'piscina-3', 'piscina-4', 'piscina-5', 'piscina-6'] },
+  { name: 'Pátio', files: ['patio-1', 'patio-2'] },
   { name: 'Cozinha completa', files: ['cozinha-completa', 'cozinha-cooktop', 'cozinha-vista-piscina'] },
   {
     name: 'Quartos',
@@ -84,9 +87,7 @@ export const galleryCategories: GalleryCategory[] = [
     ],
   },
   { name: 'Lavabo', files: ['lavabo-area-gourmet'] },
-  { name: 'Pátio', files: ['patio-1', 'patio-2'] },
-  { name: 'Exterior', files: ['fachada-piscina', 'exterior-1', 'exterior-3', 'exterior-4'] },
-  { name: 'Piscina', files: ['piscina-bar-molhado', 'piscina-noite', 'deck-area-gourmet', 'piscina-3', 'piscina-4', 'piscina-5', 'piscina-6'] },
+  { name: 'Sala de estar', files: ['sala-estar'] },
 ];
 
 export interface CondoPhoto {
