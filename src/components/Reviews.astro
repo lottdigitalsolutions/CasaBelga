@@ -2,7 +2,6 @@
 import Icon from './Icon.astro';
 import airbnb from '../assets/airbnb-areia.webp';
 import { reviews } from '../data/content';
-import { SITE } from '../data/site';
 import { useT, type Lang } from '../i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -55,11 +54,6 @@ const guest = t('Hóspede no Airbnb');
         ))}
       </div>
       <button type="button" class="rv-arrow" data-rv-step="1" aria-controls="cb-rv-track" aria-label={t('Próxima')}><Icon name="arrowRight" size={16} /></button>
-    </div>
-    <div class="center">
-      <a class="minlink" href={SITE.airbnbUrl} target="_blank" rel="noopener noreferrer">
-        <img src={airbnb.src} width="14" height="15" alt="" class="airbnb-ico" />{t('Acessar Airbnb')}<Icon name="arrowUpRight" size={13} class="arrow" />
-      </a>
     </div>
   </div>
 </section>

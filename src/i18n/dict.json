@@ -775,9 +775,9 @@
   "Fully equipped kitchen",
   "Cocina completa"
  ],
- "Fogão, forno, micro-ondas, pratos e talheres, taças de vinho e itens básicos de cozinha.": [
-  "Stove, oven, microwave, plates and cutlery, wine glasses and kitchen basics.",
-  "Cocina, horno, microondas, platos y cubiertos, copas de vino y utensilios básicos."
+ "Fogão, cooktop de indução, forno, micro-ondas, churrasqueira elétrica, pratos e talheres, taças de vinho e utensílios de cozinha.": [
+  "Stove, induction cooktop, oven, microwave, electric grill, plates and cutlery, wine glasses and kitchen utensils.",
+  "Estufa, placa de inducción, horno, microondas, parrilla eléctrica, platos y cubiertos, copas de vino y utensilios de cocina."
  ],
  "Banheiro da suíte": [
   "Suite bathroom",
@@ -803,9 +803,9 @@
   "Wooden deck, hammocks on the porch and the pool right in front.",
   "Deck de madera, hamacas en la galería y la piscina justo enfrente."
  ],
- "Bancos dentro da água e a cascata da hidromassagem.": [
-  "Seats in the water and the hot tub waterfall.",
-  "Bancos dentro del agua y la cascada del hidromasaje."
+ "Bancos dentro da água, cascata e a hidromassagem aquecida.": [
+  "Seats in the water, a waterfall and the heated hot tub.",
+  "Bancos dentro del agua, cascada y el hidromasaje climatizado."
  ],
  "Piscina iluminada": [
   "Lit-up pool",
@@ -863,9 +863,9 @@
   "Living room",
   "Sala de estar"
  ],
- "Sofás, TV e a escada para os quartos.": [
-  "Sofas, TV and the stairs to the bedrooms.",
-  "Sofás, TV y la escalera a los cuartos."
+ "Área de convivência e escada para os quartos do primeiro andar.": [
+  "Living area and the stairs to the bedrooms on the first floor.",
+  "Área de convivencia y escalera a las habitaciones del primer piso."
  ],
  "Suíte com TV": [
   "Suite with TV",
@@ -939,9 +939,9 @@
   "Vacation home",
   "Casa de temporada"
  ],
- "Condomínio Arquipélago do Sol Grand Canaria": [
-  "Arquipélago do Sol Grand Canaria gated community",
-  "Condominio Arquipélago do Sol Grand Canaria"
+ "Condomínio Arquipélago do Sol - Grand Canaria": [
+  "Arquipélago do Sol - Grand Canaria gated community",
+  "Condominio Arquipélago do Sol - Grand Canaria"
  ],
  "Ver datas livres": [
   "See available dates",
@@ -990,6 +990,10 @@
  "Piscina com bar molhado": [
   "Pool with swim-up bar",
   "Piscina con bar acuático"
+ ],
+ "Piscina com bar molhado e hidromassagem": [
+  "Pool with swim-up bar and hot tub",
+  "Piscina con bar acuático e hidromasaje"
  ],
  "Bancos dentro da água e cascata, de frente para o deck.": [
   "In-water stools and a waterfall, facing the deck.",
@@ -1135,21 +1139,21 @@
   "Beyond the house",
   "Más allá de la casa"
  ],
- "E quando sair do portão, o lazer continua": [
-  "And past the gate, the fun goes on",
+ "E quando sair pelo portão, o lazer continua": [
+  "And when you step out the gate, the fun goes on",
   "Y al salir por el portón, la diversión continúa"
  ],
  "Tudo o que você viu até aqui fica dentro do": [
   "Everything you have seen so far is inside the",
   "Todo lo que has visto hasta aquí está dentro del"
  ],
- ": fechado, com portaria 24h e ruas tranquilas, onde as crianças andam de bicicleta e os adultos descansam sem preocupação.": [
-  ": gated, with a 24-hour front desk and quiet streets where kids ride their bikes and adults relax worry-free.",
-  ": cerrado, con portería 24 h y calles tranquilas, donde los niños andan en bicicleta y los adultos descansan sin preocupaciones."
+ ": condomínio fechado, com portaria 24h e ruas tranquilas, onde as crianças andam de bicicleta e os adultos descansam sem preocupação.": [
+  ": a gated community with a 24-hour front desk and quiet streets where kids ride their bikes and adults relax worry-free.",
+  ": condominio cerrado, con portería 24 h y calles tranquilas, donde los niños andan en bicicleta y los adultos descansan sin preocupaciones."
  ],
- "Quadras, academia ao ar livre e espaço para os pequenos completam a estadia de quem quer variar o programa sem pegar o carro.": [
-  "Sports courts, an outdoor gym and a kids’ area round out the stay for anyone who wants a change of plans without getting in the car.",
-  "Canchas, gimnasio al aire libre y espacio para los pequeños completan la estadía de quien quiere variar el plan sin tomar el auto."
+ "Quadras esportivas ao ar livre e espaços dedicados às crianças tornam a estadia ainda mais especial, com opções de lazer para todas as idades.": [
+  "Outdoor sports courts and spaces dedicated to kids make the stay even more special, with leisure options for all ages.",
+  "Canchas deportivas al aire libre y espacios dedicados a los niños hacen la estadía aún más especial, con opciones de ocio para todas las edades."
  ],
  "Portaria 24h": [
   "24-hour front desk",
@@ -1182,6 +1186,10 @@
  "Academia": [
   "Gym",
   "Gimnasio"
+ ],
+ "Academia (somente para proprietários)": [
+  "Gym (owners only)",
+  "Gimnasio (solo para propietarios)"
  ],
  "Club kids": [
   "Kids club",
@@ -1371,49 +1379,49 @@
   "How does booking work?",
   "¿Cómo funciona la reserva?"
  ],
- "Escolha as datas na agenda e envie pelo WhatsApp. Respondemos com o valor, as condições e o link para pagamento do sinal. Se preferir, a casa também está no Airbnb.": [
-  "Pick your dates in the calendar and send them via WhatsApp. We reply with the price, the terms and a link to pay the deposit. If you prefer, the house is also on Airbnb.",
-  "Elige las fechas en el calendario y envíalas por WhatsApp. Respondemos con el valor, las condiciones y el enlace para pagar la seña. Si prefieres, la casa también está en Airbnb."
+ "Escolha as datas na agenda e envie pelo WhatsApp. Responderemos com o valor e as condições de pagamento.": [
+  "Pick your dates on the calendar and send them via WhatsApp. We will reply with the price and payment terms.",
+  "Elige las fechas en el calendario y envíalas por WhatsApp. Te responderemos con el precio y las condiciones de pago."
  ],
  "A casa aceita pets?": [
   "Are pets allowed?",
   "¿Se admiten mascotas?"
  ],
- "Sim. Pedimos apenas que avise na reserva quantos e de que porte são, para prepararmos a casa.": [
-  "Yes. Just let us know how many and what size when you book, so we can get the house ready.",
-  "Sí. Solo pedimos que avises en la reserva cuántas son y de qué tamaño, para preparar la casa."
+ "Sim, de pequeno porte.": [
+  "Yes, small pets.",
+  "Sí, de tamaño pequeño."
  ],
  "Tem ar-condicionado?": [
   "Is there air conditioning?",
   "¿Tiene aire acondicionado?"
  ],
- "Todos os quartos têm ar-condicionado. As áreas sociais são ventiladas e têm ventiladores de teto.": [
-  "All bedrooms have air conditioning. The common areas are airy and have ceiling fans.",
-  "Todos los dormitorios tienen aire acondicionado. Las áreas comunes son ventiladas y tienen ventiladores de techo."
+ "Sim, todos os quartos têm ar-condicionado. As áreas sociais são bem ventiladas.": [
+  "Yes, every bedroom has air conditioning. The common areas are well ventilated.",
+  "Sí, todas las habitaciones tienen aire acondicionado. Las áreas comunes están bien ventiladas."
  ],
  "Posso fazer festas ou eventos?": [
   "Can I host parties or events?",
   "¿Puedo hacer fiestas o eventos?"
  ],
- "Pode, sim! Aniversários, encontros de família e confraternizações são bem-vindos. Só pedimos atenção ao som: a partir das 22h vale o horário de silêncio do condomínio, então a música precisa baixar.": [
-  "Yes! Birthdays, family gatherings and get-togethers are welcome. We just ask you to mind the volume: the community’s quiet hours start at 10 pm, so the music needs to come down.",
-  "¡Sí! Cumpleaños, reuniones familiares y celebraciones son bienvenidos. Solo pedimos cuidado con el sonido: desde las 22 h rige el horario de silencio del condominio, así que la música debe bajar."
+ "Sim. Festas e eventos de pequeno porte, aniversários, encontros de família e confraternizações são bem-vindos. Só pedimos atenção ao som: entre 22:00 e 08:00 só é permitido som ambiente, evite o som alto.": [
+  "Yes. Small parties and events, birthdays, family gatherings and get-togethers are welcome. We just ask you to mind the volume: between 10:00 pm and 8:00 am only background music is allowed, so please avoid loud sound.",
+  "Sí. Fiestas y eventos pequeños, cumpleaños, reuniones familiares y celebraciones son bienvenidos. Solo pedimos cuidado con el sonido: entre las 22:00 y las 08:00 solo se permite música ambiente, evita el volumen alto."
  ],
  "A cozinha é equipada?": [
   "Is the kitchen equipped?",
   "¿La cocina está equipada?"
  ],
- "Sim: geladeira, freezer, fogão, forno, micro-ondas, airfryer, louças e utensílios para 15 pessoas.": [
-  "Yes: fridge, freezer, stove, oven, microwave, air fryer, dishes and utensils for 15 people.",
-  "Sí: heladera, freezer, cocina, horno, microondas, freidora de aire, vajilla y utensilios para 15 personas."
+ "Sim: geladeira, freezer, fogão de indução, forno, micro-ondas, airfryer, liquidificador, sanduicheira e utensílios de cozinha para até 20 pessoas.": [
+  "Yes: fridge, freezer, induction stove, oven, microwave, air fryer, blender, sandwich maker and kitchen utensils for up to 20 people.",
+  "Sí: refrigerador, congelador, cocina de inducción, horno, microondas, freidora de aire, licuadora, sandwichera y utensilios de cocina para hasta 20 personas."
  ],
  "Qual a distância até a praia?": [
   "How far is the beach?",
   "¿A qué distancia está la playa?"
  ],
- "A casa fica a 500m da praia da Barra de São Miguel. A Praia do Gunga fica a poucos minutos de carro ou barco.": [
-  "The house is 500m from Barra de São Miguel beach. Gunga Beach is a few minutes away by car or boat.",
-  "La casa está a 500m de la playa de Barra de São Miguel. La Playa del Gunga está a pocos minutos en auto o barco."
+ "São cerca de 15 minutos a pé até a praia da Barra de São Miguel.": [
+  "It is about a 15-minute walk to Barra de São Miguel beach.",
+  "Son unos 15 minutos a pie hasta la playa de Barra de São Miguel."
  ],
  "Seguir no Instagram": [
   "Follow on Instagram",
@@ -1427,9 +1435,9 @@
   "Check the available dates and chat with us on WhatsApp.",
   "Mira las fechas libres y habla con nosotros por WhatsApp."
  ],
- "Casa de temporada no Condomínio Arquipélago do Sol Grand Canaria, Barra de São Miguel, Alagoas.": [
-  "Vacation home in the Arquipélago do Sol Grand Canaria gated community, Barra de São Miguel, Alagoas, Brazil.",
-  "Casa de temporada en el Condominio Arquipélago do Sol Grand Canaria, Barra de São Miguel, Alagoas, Brasil."
+ "Casa de temporada no Condomínio Arquipélago do Sol - Grand Canaria, Barra de São Miguel, Alagoas.": [
+  "Vacation home in the Arquipélago do Sol - Grand Canaria gated community, Barra de São Miguel, Alagoas, Brazil.",
+  "Casa de temporada en el Condominio Arquipélago do Sol - Grand Canaria, Barra de São Miguel, Alagoas, Brasil."
  ],
  "Contato": [
   "Contact",
@@ -1582,5 +1590,21 @@
  "@casabelga_": [
   "@casabelga_",
   "@casabelga_"
+ ],
+ "Qual o horário de check-in e check-out?": [
+  "What are the check-in and check-out times?",
+  "¿Cuál es el horario de check-in y check-out?"
+ ],
+ "O check-in é às 12:00 e o check-out às 14:00, mas esses horários podem variar conforme a época do ano e a disponibilidade.": [
+  "Check-in is at 12:00 pm and check-out at 2:00 pm, but these times may vary depending on the season and availability.",
+  "El check-in es a las 12:00 y el check-out a las 14:00, pero estos horarios pueden variar según la época del año y la disponibilidad."
+ ],
+ "O que está incluído no pacote?": [
+  "What is included in the package?",
+  "¿Qué está incluido en el paquete?"
+ ],
+ "Taxa de limpeza, piscineiro e energia até 50kw/dia. Para estimular o consumo consciente da energia, só cobramos quando ultrapassa essa média estabelecida.": [
+  "Cleaning fee, pool maintenance and electricity up to 50 kW/day. To encourage mindful energy use, we only charge when usage goes over this set average.",
+  "Tarifa de limpieza, mantenimiento de la piscina y energía hasta 50 kW/día. Para fomentar el consumo consciente de energía, solo cobramos cuando se supera ese promedio establecido."
  ]
 }

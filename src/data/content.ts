@@ -13,7 +13,7 @@ export interface Photo {
 /** Todas as fotos da casa ("Ver todas as fotos"). */
 export const photos: Photo[] = [
   { label: 'A casa e a piscina', title: 'A casa e a piscina', sub: 'Deck de madeira, redes na varanda e a piscina logo à frente.', src: 'galeria/fachada-piscina' },
-  { label: 'Piscina com bar molhado', title: 'Piscina com bar molhado', sub: 'Bancos dentro da água e a cascata da hidromassagem.', src: 'galeria/piscina-bar-molhado' },
+  { label: 'Piscina com bar molhado e hidromassagem', title: 'Piscina com bar molhado e hidromassagem', sub: 'Bancos dentro da água, cascata e a hidromassagem aquecida.', src: 'galeria/piscina-bar-molhado' },
   { label: 'Piscina iluminada', title: 'Piscina iluminada', sub: 'À noite, a piscina e a hidromassagem ganham luz própria.', src: 'galeria/piscina-noite' },
   { label: 'Redes no pergolado', title: 'Redes no pergolado', sub: 'Sombra, grama e uma rede para cada um.', src: 'galeria/redes-pergolado' },
   { label: 'Deck e área gourmet', title: 'Deck e área gourmet', sub: 'Da rede para a piscina em poucos passos.', src: 'galeria/deck-area-gourmet' },
@@ -28,11 +28,11 @@ export const photos: Photo[] = [
   { label: 'Piscina iluminada e hidromassagem', title: 'Piscina iluminada e hidromassagem', sub: 'À noite, luzes no deck e na piscina, com a hidromassagem elevada.', src: 'galeria/piscina-5' },
   { label: 'Hidromassagem com luz azul', title: 'Hidromassagem com luz azul', sub: 'Hidromassagem iluminada, com TV na parede de pedra.', src: 'galeria/piscina-6' },
   { label: 'Deck com espreguiçadeiras', title: 'Deck com espreguiçadeiras', sub: 'Espreguiçadeiras na beira da piscina e coqueiros ao fundo.', src: 'galeria/deck-espreguicadeiras' },
-  { label: 'Cozinha completa', title: 'Cozinha completa', sub: 'Fogão, forno, micro-ondas, pratos e talheres, taças de vinho e itens básicos de cozinha.', src: 'galeria/cozinha-completa' },
+  { label: 'Cozinha completa', title: 'Cozinha completa', sub: 'Fogão, cooktop de indução, forno, micro-ondas, churrasqueira elétrica, pratos e talheres, taças de vinho e utensílios de cozinha.', src: 'galeria/cozinha-completa' },
   { label: 'Cooktop e panelas', title: 'Cooktop e panelas', sub: 'Cooktop na bancada de pedra, panelas e a TV ao lado.', src: 'galeria/cozinha-cooktop' },
   { label: 'Cozinha vista da piscina', title: 'Cozinha vista da piscina', sub: 'Bancada de madeira com banquetas, TV e a hidromassagem logo à frente.', src: 'galeria/cozinha-vista-piscina' },
   { label: 'Mesa posta', title: 'Mesa posta', sub: 'Mesa de madeira para as refeições ao ar livre.', src: 'galeria/mesa-posta' },
-  { label: 'Sala de estar', title: 'Sala de estar', sub: 'Sofás, TV e a escada para os quartos.', src: 'galeria/sala-estar' },
+  { label: 'Sala de estar', title: 'Sala de estar', sub: 'Área de convivência e escada para os quartos do primeiro andar.', src: 'galeria/sala-estar' },
   { label: 'Quarto 1 · Cama queen, TV e frigobar', title: 'Cama queen, TV e frigobar', sub: '', src: 'galeria/quarto1-1' },
   { label: 'Quarto 1 · Janela para a varanda', title: 'Janela para a varanda', sub: '', src: 'galeria/quarto1-2' },
   { label: 'Quarto 1 · Camas de solteiro e ar-condicionado', title: 'Camas de solteiro e ar-condicionado', sub: '', src: 'galeria/quarto1-3' },
@@ -105,7 +105,7 @@ export const condoPhotos: CondoPhoto[] = [
   { src: 'condominio/futmesa', label: 'Futmesa', alt: 'Mesa de futmesa na área coberta' },
   { src: 'condominio/beach-tennis', label: 'Beach tennis', alt: 'Pessoas jogando beach tennis na quadra de areia' },
   { src: 'condominio/academia-ar-livre', label: 'Academia ao ar livre', alt: 'Aparelhos amarelos da academia ao ar livre' },
-  { src: 'condominio/academia', label: 'Academia', alt: 'Academia com esteiras e televisão' },
+  { src: 'condominio/academia', label: 'Academia (somente para proprietários)', alt: 'Academia com esteiras e televisão' },
   { src: 'condominio-club-kids', label: 'Play Kids', alt: 'Play Kids com escorregadores e piscina de bolinhas' },
 ];
 
@@ -233,12 +233,14 @@ export const guideTopics: GuideTopic[] = [
 ];
 
 export const faq: [string, string][] = [
-  ['Como funciona a reserva?', 'Escolha as datas na agenda e envie pelo WhatsApp. Respondemos com o valor, as condições e o link para pagamento do sinal. Se preferir, a casa também está no Airbnb.'],
-  ['A casa aceita pets?', 'Sim. Pedimos apenas que avise na reserva quantos e de que porte são, para prepararmos a casa.'],
-  ['Tem ar-condicionado?', 'Todos os quartos têm ar-condicionado. As áreas sociais são ventiladas e têm ventiladores de teto.'],
-  ['Posso fazer festas ou eventos?', 'Pode, sim! Aniversários, encontros de família e confraternizações são bem-vindos. Só pedimos atenção ao som: a partir das 22h vale o horário de silêncio do condomínio, então a música precisa baixar.'],
-  ['A cozinha é equipada?', 'Sim: geladeira, freezer, fogão, forno, micro-ondas, airfryer, louças e utensílios para 15 pessoas.'],
-  ['Qual a distância até a praia?', 'A casa fica a 500m da praia da Barra de São Miguel. A Praia do Gunga fica a poucos minutos de carro ou barco.'],
+  ['Como funciona a reserva?', 'Escolha as datas na agenda e envie pelo WhatsApp. Responderemos com o valor e as condições de pagamento.'],
+  ['A casa aceita pets?', 'Sim, de pequeno porte.'],
+  ['Tem ar-condicionado?', 'Sim, todos os quartos têm ar-condicionado. As áreas sociais são bem ventiladas.'],
+  ['Posso fazer festas ou eventos?', 'Sim. Festas e eventos de pequeno porte, aniversários, encontros de família e confraternizações são bem-vindos. Só pedimos atenção ao som: entre 22:00 e 08:00 só é permitido som ambiente, evite o som alto.'],
+  ['A cozinha é equipada?', 'Sim: geladeira, freezer, fogão de indução, forno, micro-ondas, airfryer, liquidificador, sanduicheira e utensílios de cozinha para até 20 pessoas.'],
+  ['Qual a distância até a praia?', 'São cerca de 15 minutos a pé até a praia da Barra de São Miguel.'],
+  ['Qual o horário de check-in e check-out?', 'O check-in é às 12:00 e o check-out às 14:00, mas esses horários podem variar conforme a época do ano e a disponibilidade.'],
+  ['O que está incluído no pacote?', 'Taxa de limpeza, piscineiro e energia até 50kw/dia. Para estimular o consumo consciente da energia, só cobramos quando ultrapassa essa média estabelecida.'],
 ];
 
 /** Avaliações reais do Airbnb (texto original em português). */

@@ -18,7 +18,7 @@ export const SITE = {
     video: 'https://www.instagram.com/p/DTYwPtREo9U/',
     photo: 'https://www.instagram.com/p/DIy0AAbJK9K/?img_index=1',
   },
-  condominium: 'Condomínio Arquipélago do Sol Grand Canaria',
+  condominium: 'Condomínio Arquipélago do Sol - Grand Canaria',
   city: 'Barra de São Miguel',
   state: 'AL',
   stateName: 'Alagoas',
