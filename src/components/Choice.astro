@@ -7,7 +7,6 @@ import '@fontsource/courier-prime/400.css';
 import '@fontsource/courier-prime/700.css';
 import '../styles/choice.css';
 import Base from '../layouts/Base.astro';
-import LangSwitch from './LangSwitch.astro';
 import villa from '../assets/villa-bosque-hero.webp';
 import casa from '../assets/hero-casa.webp';
 import canario from '../assets/canario-palha-v3.webp';
@@ -117,7 +116,6 @@ const villaUrl = SITE.villaBosqueUrl;
       <h1 class="ch-in ch-kicker">{TXT.kicker}</h1>
       <p class="ch-in ch-lead" style="animation-delay:.12s">{TXT.lead}</p>
     </header>
-    <div class="ch-langs"><LangSwitch lang={lang} page="choice" /></div>
 
     <!-- LITORAL SUL · CASABELGA -->
     <section class="ch-half ch-s" aria-labelledby="ch-s-t">
