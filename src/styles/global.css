@@ -605,19 +605,19 @@ body.locked { overflow: hidden; }
 /* =========================================================
    12. Instagram
    ========================================================= */
-.insta { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
-.insta__card { position: relative; display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 4/5; padding: clamp(20px, 2.6vw, 36px); background: var(--cream); color: var(--green); text-decoration: none; overflow: hidden; }
-.insta__card:hover { color: var(--green); }
-.insta__top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
-.insta__top h2 { margin: 0; font: 600 clamp(34px, 3.6vw, 54px)/.95 var(--display); letter-spacing: -.035em; }
-.insta__bottom { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
-.insta__handle { font: 500 13px ui-monospace, Menlo, monospace; color: var(--muted); }
-.insta__txt { font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 260px; }
-.insta__follow { display: inline-flex; align-items: center; gap: 10px; font: 600 15px var(--body); padding: 14px 22px; border-radius: 999px; background: var(--green); color: var(--cream); }
-.insta__post { position: relative; display: block; aspect-ratio: 4/5; background: var(--night); text-decoration: none; overflow: hidden; }
-.insta__post video, .insta__post img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-.insta__badge { position: absolute; top: 16px; right: 16px; width: 34px; height: 34px; border-radius: 50%; background: rgba(24,34,27,.45); display: flex; align-items: center; justify-content: center; }
-@media (max-width: 700px) { .insta__card { aspect-ratio: auto; min-height: 380px; gap: 40px; } }
+.insta { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(40px, 6vw, 96px); }
+.insta__copy { flex: 1 1 320px; max-width: 460px; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.insta__eyebrow { display: inline-flex; align-items: center; gap: 10px; }
+.insta__follow { margin-top: 6px; }
+.insta__posts { flex: 1.4 1 420px; display: flex; flex-wrap: wrap; gap: 18px; }
+.insta__post { flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 12px; text-decoration: none; }
+.insta__media { position: relative; aspect-ratio: 4/5; overflow: hidden; border-radius: 4px; background: var(--green); }
+.insta__media video, .insta__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s var(--ease); }
+.insta__post:hover .insta__media video, .insta__post:hover .insta__media img { transform: scale(1.03); }
+.insta__badge { position: absolute; top: 12px; right: 12px; display: flex; color: var(--cream); filter: drop-shadow(0 1px 3px rgba(0,0,0,.4)); }
+.insta__more { display: inline-flex; align-items: center; gap: 8px; font: 600 12px var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--rust); opacity: .85; transition: gap .3s, opacity .3s; }
+.insta__post:hover .insta__more, .insta__post:focus-visible .insta__more { gap: 12px; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .insta__media video, .insta__media img, .insta__more { transition: none; } }
 
 /* =========================================================
    13. Chamada final + rodapé

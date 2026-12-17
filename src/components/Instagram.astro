@@ -9,26 +9,31 @@ interface Props { lang: Lang }
 const t = useT(Astro.props.lang);
 const posterImg = await getImage({ src: poster, width: 940, format: 'webp', quality: 80 });
 ---
-<section id="instagram" class="bg-sand" aria-label="Instagram">
-  <div class="insta">
-    <a class="insta__card" href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer">
-      <div class="insta__top">
-        <h2>{t('Siga-nos')}<br />{t('no Instagram')}</h2>
-        <Icon name="instagram" size={28} stroke="#2E4A36" />
-      </div>
-      <div class="insta__bottom">
-        <span class="insta__handle">{SITE.instagramHandle}</span>
-        <span class="insta__txt">{t('Bastidores, dias de sol e as datas livres em primeira mão.')}</span>
-        <span class="insta__follow"><Icon name="instagram" size={18} />{t('Seguir no Instagram')}</span>
-      </div>
-    </a>
-    <a class="insta__post" href={SITE.instagramPosts.video} target="_blank" rel="noopener noreferrer" aria-label={t('Ver post no Instagram')}>
-      <video data-autoplay src="/media/insta-post-1.mp4" poster={posterImg.src} muted loop playsinline preload="none" aria-hidden="true" width="470" height="776"></video>
-      <span class="insta__badge" aria-hidden="true"><Icon name="instagram" size={17} stroke="#F5EFE4" strokeWidth={1.8} /></span>
-    </a>
-    <a class="insta__post" href={SITE.instagramPosts.photo} target="_blank" rel="noopener noreferrer" aria-label={t('Ver post no Instagram')}>
-      <Image src={post2} alt="" widths={[400, 634, 900]} sizes="(max-width: 700px) 100vw, 33vw" quality={86} loading="lazy" />
-      <span class="insta__badge" aria-hidden="true"><Icon name="instagram" size={17} stroke="#F5EFE4" strokeWidth={1.8} /></span>
-    </a>
+<section id="instagram" class="section bg-sand" aria-labelledby="insta-t">
+  <div class="wrap insta">
+    <div class="insta__copy">
+      <span class="eyebrow insta__eyebrow" data-reveal><Icon name="instagram" size={18} strokeWidth={1.6} />Instagram</span>
+      <h2 id="insta-t" class="h2" data-reveal>{t('Acompanhe a CasaBelga no Instagram.')}</h2>
+      <p class="text" data-reveal>{t('Bastidores, dias de sol e as datas livres em primeira mão.')}</p>
+      <a class="btn btn--green insta__follow" href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer" data-reveal>
+        <Icon name="instagram" size={18} strokeWidth={1.6} />{t('Seguir no Instagram')}
+      </a>
+    </div>
+    <div class="insta__posts">
+      <a class="insta__post" href={SITE.instagramPosts.video} target="_blank" rel="noopener noreferrer" aria-label={t('Ver post no Instagram')} data-reveal>
+        <div class="insta__media">
+          <video data-autoplay src="/media/insta-post-1.mp4" poster={posterImg.src} muted loop playsinline preload="none" aria-hidden="true" width="470" height="776"></video>
+          <span class="insta__badge" aria-hidden="true"><Icon name="instagram" size={22} strokeWidth={1.6} /></span>
+        </div>
+        <span class="insta__more">{t('Ver post')}<Icon name="arrowUpRight" size={12} strokeWidth={2} /></span>
+      </a>
+      <a class="insta__post" href={SITE.instagramPosts.photo} target="_blank" rel="noopener noreferrer" aria-label={t('Ver post no Instagram')} data-reveal>
+        <div class="insta__media">
+          <Image src={post2} alt="" widths={[400, 634, 900]} sizes="(max-width: 700px) 100vw, 30vw" quality={86} loading="lazy" />
+          <span class="insta__badge" aria-hidden="true"><Icon name="instagram" size={22} strokeWidth={1.6} /></span>
+        </div>
+        <span class="insta__more">{t('Ver post')}<Icon name="arrowUpRight" size={12} strokeWidth={2} /></span>
+      </a>
+    </div>
   </div>
 </section>

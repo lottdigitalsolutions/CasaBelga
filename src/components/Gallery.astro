@@ -10,10 +10,9 @@ const t = useT(Astro.props.lang);
 const cards = galleryCategories.map((c, ci) => {
   const files = c.rooms ? c.rooms[0].files : c.files!;
   const first = photos.find((p) => p.src === `galeria/${files[0]}`)!;
-  const n = files.length;
   const sub = c.rooms
     ? t(`${c.rooms.length} quartos, com camas de casal e de solteiro, ar-condicionado e TV.`)
-    : (n > 1 ? `${n} ${t('fotos')} · ` : '') + t(first.sub);
+    : t(first.sub);
   return { ci, title: t(c.name), sub, img: asset(first.src) };
 });
 ---
@@ -24,7 +23,7 @@ const cards = galleryCategories.map((c, ci) => {
         <span class="eyebrow" data-reveal>{t('Galeria')}</span>
         <h2 id="galeria-t" class="h2" data-reveal>{t('Passeie pela casa')}</h2>
       </div>
-      <p class="text" style="max-width:500px;line-height:1.65" data-reveal>{t('Da piscina com bar molhado aos quartos, cada ambiente foi pensado para receber bem: conforto para o grupo inteiro e espaço para cada um ter o seu momento.')}</p>
+      <p class="text" style="max-width:500px;line-height:1.65" data-reveal>{t('Da piscina aos quartos, cada ambiente foi pensado para receber bem: conforto para o grupo inteiro e espaço para cada um ter o seu momento.')}</p>
     </div>
 
     <div class="gwrap" data-reveal="fade">

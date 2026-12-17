@@ -711,7 +711,7 @@
   "When you go out",
   "Al salir"
  ],
- "Desligue todos os equipamentos elétricos ao sair, principalmente a bomba da piscina no disjuntor e os ares-condicionados.": [
+ "Desligue todos os equipamentos elétricos ao sair, principalmente a bomba da piscina no disjuntor e os ar-condicionados.": [
   "Turn off all electrical equipment when you leave, especially the pool pump at the breaker and the air conditioners.",
   "Apaga todos los equipos eléctricos al salir, sobre todo la bomba de la piscina en el disyuntor y los aires acondicionados."
  ],
@@ -939,9 +939,9 @@
   "Vacation home",
   "Casa de temporada"
  ],
- "Condomínio Arquipélago do Sol - Grand Canaria": [
-  "Arquipélago do Sol - Grand Canaria gated community",
-  "Condominio Arquipélago do Sol - Grand Canaria"
+ "Condomínio Arquipélago do Sol - Gran Canaria": [
+  "Arquipélago do Sol - Gran Canaria gated community",
+  "Condominio Arquipélago do Sol - Gran Canaria"
  ],
  "Ver datas livres": [
   "See available dates",
@@ -963,13 +963,13 @@
   "Some beach houses you just visit. Others are where you finally disconnect.",
   "Hay casas de playa que se visitan. Y hay casas de playa donde por fin te desconectas."
  ],
- "A CasaBelga foi pensada para os encontros: a mesa grande na área gourmet, as crianças no bar molhado, a rede na varanda no fim da tarde. O grupo inteiro fica junto, sem ninguém abrir mão do seu espaço.": [
-  "CasaBelga was designed for getting together: the big table in the outdoor kitchen, the kids at the swim-up bar, the hammock on the porch in the late afternoon. The whole group stays together, and everyone still has a space of their own.",
-  "CasaBelga fue pensada para los encuentros: la mesa grande en el área gourmet, los niños en el bar dentro de la piscina, la hamaca en la terraza al final de la tarde. Todo el grupo se queda junto, sin que nadie renuncie a su espacio."
+ "A CasaBelga foi pensada para transformar os encontros em momentos especiais: o almoço que se prolonga na área gourmet, as crianças brincando na piscina, os drinks no bar molhado, o relaxamento na hidromassagem aquecida e o descanso na rede ao fim da tarde. Cada ambiente convida a uma experiência diferente, mas todos têm algo em comum: aproximam as pessoas.": [
+  "CasaBelga was designed to turn time together into special moments: the lunch that stretches on in the outdoor kitchen, the kids playing in the pool, drinks at the swim-up bar, unwinding in the heated hot tub and resting in the hammock in the late afternoon. Each space invites a different experience, but they all have one thing in common: they bring people closer.",
+  "CasaBelga fue pensada para transformar los encuentros en momentos especiales: el almuerzo que se alarga en el área gourmet, los niños jugando en la piscina, los tragos en el bar dentro de la piscina, el relax en el hidromasaje climatizado y el descanso en la hamaca al final de la tarde. Cada ambiente invita a una experiencia distinta, pero todos tienen algo en común: acercan a las personas."
  ],
- "A poucos passos da praia da Barra de São Miguel e dentro de um condomínio tranquilo, a rotina fica do lado de fora do portão. Sem trânsito, sem horário, sem notificação: só pé na areia, mergulho na piscina e aquela sensação boa de se sentir livre.": [
-  "A short walk from the beach in Barra de São Miguel and inside a quiet gated community, everyday life stays outside the gate. No traffic, no schedule, no notifications: just toes in the sand, a dip in the pool and that good feeling of being free.",
-  "A pocos pasos de la playa de Barra de São Miguel y dentro de un condominio tranquilo, la rutina se queda del otro lado del portón. Sin tráfico, sin horarios, sin notificaciones: solo pies en la arena, un chapuzón en la piscina y esa buena sensación de sentirse libre."
+ "A poucos passos da praia da Barra de São Miguel e dentro de um condomínio tranquilo, aqui o tempo ganha outro ritmo. A pressa fica para trás. Sem trânsito, sem horário, sem notificações: só pé na areia, mergulho na piscina e aquela sensação boa de se sentir livre.": [
+  "A short walk from the beach in Barra de São Miguel and inside a quiet gated community, time moves at a different pace here. The rush stays behind. No traffic, no schedule, no notifications: just toes in the sand, a dip in the pool and that good feeling of being free.",
+  "A pocos pasos de la playa de Barra de São Miguel y dentro de un condominio tranquilo, aquí el tiempo toma otro ritmo. La prisa se queda atrás. Sin tráfico, sin horarios, sin notificaciones: solo pies en la arena, un chapuzón en la piscina y esa buena sensación de sentirse libre."
  ],
  "“Casa cheia, coração tranquilo.”": [
   "“Full house, easy heart.”",
@@ -979,9 +979,9 @@
   "Take a walk through the house",
   "Recorre la casa"
  ],
- "Da piscina com bar molhado aos quartos, cada ambiente foi pensado para receber bem: conforto para o grupo inteiro e espaço para cada um ter o seu momento.": [
-  "From the pool with its swim-up bar to the bedrooms, every space was designed to welcome you: comfort for the whole group and room for everyone to have their own moment.",
-  "De la piscina con bar acuático a los dormitorios, cada ambiente fue pensado para recibir bien: comodidad para todo el grupo y espacio para que cada uno tenga su momento."
+ "Da piscina aos quartos, cada ambiente foi pensado para receber bem: conforto para o grupo inteiro e espaço para cada um ter o seu momento.": [
+  "From the pool to the bedrooms, every space was designed to welcome you: comfort for the whole group and room for everyone to have their own moment.",
+  "De la piscina a los dormitorios, cada ambiente fue pensado para recibir bien: comodidad para todo el grupo y espacio para que cada uno tenga su momento."
  ],
  "Ampliar foto": [
   "View photo",
@@ -1031,9 +1031,9 @@
   "Living room open to the porch and the kitchen.",
   "Sala de estar abierta a la terraza y la cocina."
  ],
- "Deck com redes": [
-  "Deck with hammocks",
-  "Deck con hamacas"
+ "Redário": [
+  "Hammock area",
+  "Zona de hamacas"
  ],
  "Redes e espreguiçadeiras sob o pergolado.": [
   "Hammocks and loungers under the pergola.",
@@ -1143,11 +1143,15 @@
   "And when you step out the gate, the fun goes on",
   "Y al salir por el portón, la diversión continúa"
  ],
- "Tudo o que você viu até aqui fica dentro do": [
-  "Everything you have seen so far is inside the",
-  "Todo lo que has visto hasta aquí está dentro del"
+ "Tudo o que você vai ver a partir de agora fica dentro do condomínio": [
+  "Everything you'll see from here on is inside",
+  "Todo lo que vas a ver a partir de ahora está dentro del condominio"
  ],
- ": condomínio fechado, com portaria 24h e ruas tranquilas, onde as crianças andam de bicicleta e os adultos descansam sem preocupação.": [
+ "Arquipélago do Sol, Gran Canaria": [
+  "Arquipélago do Sol, Gran Canaria",
+  "Arquipélago do Sol, Gran Canaria"
+ ],
+ ": um condomínio fechado, com portaria 24h e ruas tranquilas, onde as crianças andam de bicicleta e os adultos descansam sem preocupação.": [
   ": a gated community with a 24-hour front desk and quiet streets where kids ride their bikes and adults relax worry-free.",
   ": condominio cerrado, con portería 24 h y calles tranquilas, donde los niños andan en bicicleta y los adultos descansan sin preocupaciones."
  ],
@@ -1435,9 +1439,9 @@
   "Check the available dates and chat with us on WhatsApp.",
   "Mira las fechas libres y habla con nosotros por WhatsApp."
  ],
- "Casa de temporada no Condomínio Arquipélago do Sol - Grand Canaria, Barra de São Miguel, Alagoas.": [
-  "Vacation home in the Arquipélago do Sol - Grand Canaria gated community, Barra de São Miguel, Alagoas, Brazil.",
-  "Casa de temporada en el Condominio Arquipélago do Sol - Grand Canaria, Barra de São Miguel, Alagoas, Brasil."
+ "Casa de temporada no Condomínio Arquipélago do Sol - Gran Canaria, Barra de São Miguel, Alagoas.": [
+  "Vacation home in the Arquipélago do Sol - Gran Canaria gated community, Barra de São Miguel, Alagoas, Brazil.",
+  "Casa de temporada en el Condominio Arquipélago do Sol - Gran Canaria, Barra de São Miguel, Alagoas, Brasil."
  ],
  "Contato": [
   "Contact",
@@ -1547,10 +1551,6 @@
   "View post on Instagram",
   "Ver publicación en Instagram"
  ],
- "Siga-nos": [
-  "Follow us",
-  "Síguenos"
- ],
  "Ver mais": [
   "Read more",
   "Ver más"
@@ -1575,10 +1575,6 @@
   "Read less",
   "Ver menos"
  ],
- "no Instagram": [
-  "on Instagram",
-  "en Instagram"
- ],
  "Bastidores, dias de sol e as datas livres em primeira mão.": [
   "Behind the scenes, sunny days and open dates first.",
   "Detrás de escena, días de sol y las fechas libres antes que nadie."
@@ -1595,17 +1591,17 @@
   "What are the check-in and check-out times?",
   "¿Cuál es el horario de check-in y check-out?"
  ],
- "O check-in é às 12:00 e o check-out às 14:00, mas esses horários podem variar conforme a época do ano e a disponibilidade.": [
-  "Check-in is at 12:00 pm and check-out at 2:00 pm, but these times may vary depending on the season and availability.",
-  "El check-in es a las 12:00 y el check-out a las 14:00, pero estos horarios pueden variar según la época del año y la disponibilidad."
+ "O check-in é às 15:00 e o check-out às 12:00, mas esses horários podem variar conforme a época do ano e a disponibilidade.": [
+  "Check-in is at 3:00 pm and check-out at 12:00 pm, but these times may vary depending on the season and availability.",
+  "El check-in es a las 15:00 y el check-out a las 12:00, pero estos horarios pueden variar según la época del año y la disponibilidad."
  ],
  "O que está incluído no pacote?": [
   "What is included in the package?",
   "¿Qué está incluido en el paquete?"
  ],
- "Taxa de limpeza, piscineiro e energia até 50kw/dia. Para estimular o consumo consciente da energia, só cobramos quando ultrapassa essa média estabelecida.": [
-  "Cleaning fee, pool maintenance and electricity up to 50 kW/day. To encourage mindful energy use, we only charge when usage goes over this set average.",
-  "Tarifa de limpieza, mantenimiento de la piscina y energía hasta 50 kW/día. Para fomentar el consumo consciente de energía, solo cobramos cuando se supera ese promedio establecido."
+ "Taxa de limpeza e piscineiro.": [
+  "Cleaning fee and pool maintenance.",
+  "Tarifa de limpieza y mantenimiento de la piscina."
  ],
  "Mapa do Google com a localização do condomínio": [
   "Google map showing the location of the gated community",
@@ -1614,5 +1610,13 @@
  "Livre": [
   "Available",
   "Libre"
+ ],
+ "Acompanhe a CasaBelga no Instagram.": [
+  "Follow CasaBelga on Instagram.",
+  "Sigue CasaBelga en Instagram."
+ ],
+ "Ver post": [
+  "View post",
+  "Ver publicación"
  ]
 }

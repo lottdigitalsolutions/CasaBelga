@@ -157,7 +157,7 @@ export const guideTopics: GuideTopic[] = [
       { h: 'Visitantes', t: 'Não convide mais pessoas sem permissão prévia.' },
       { h: 'Aparelhos e piscina', t: 'Siga as instruções ao manusear os aparelhos elétricos. A manutenção da piscina é feita pelo caseiro. Não entre na casa de máquinas.' },
       { h: 'Problemas ou danos', t: 'Relate imediatamente qualquer problema ou dano que ocorra durante sua estadia.' },
-      { h: 'Ao sair', t: 'Desligue todos os equipamentos elétricos ao sair, principalmente a bomba da piscina no disjuntor e os ares-condicionados.' },
+      { h: 'Ao sair', t: 'Desligue todos os equipamentos elétricos ao sair, principalmente a bomba da piscina no disjuntor e os ar-condicionados.' },
       { h: 'Animais', t: 'Não traga pet de grande porte e/ou agressivo.' },
       { h: 'Cuidados', t: 'Não fume nos quartos, nem passe roupa em cima dos lençóis: use a tábua de passar. Evite acidentes!' },
     ],
@@ -239,8 +239,8 @@ export const faq: [string, string][] = [
   ['Posso fazer festas ou eventos?', 'Sim. Festas e eventos de pequeno porte, aniversários, encontros de família e confraternizações são bem-vindos. Só pedimos atenção ao som: entre 22:00 e 08:00 só é permitido som ambiente, evite o som alto.'],
   ['A cozinha é equipada?', 'Sim: geladeira, freezer, fogão de indução, forno, micro-ondas, airfryer, liquidificador, sanduicheira e utensílios de cozinha para até 20 pessoas.'],
   ['Qual a distância até a praia?', 'São cerca de 15 minutos a pé até a praia da Barra de São Miguel.'],
-  ['Qual o horário de check-in e check-out?', 'O check-in é às 12:00 e o check-out às 14:00, mas esses horários podem variar conforme a época do ano e a disponibilidade.'],
-  ['O que está incluído no pacote?', 'Taxa de limpeza, piscineiro e energia até 50kw/dia. Para estimular o consumo consciente da energia, só cobramos quando ultrapassa essa média estabelecida.'],
+  ['Qual o horário de check-in e check-out?', 'O check-in é às 15:00 e o check-out às 12:00, mas esses horários podem variar conforme a época do ano e a disponibilidade.'],
+  ['O que está incluído no pacote?', 'Taxa de limpeza e piscineiro.'],
 ];
 
 /** Avaliações reais do Airbnb (texto original em português). */
